@@ -108,7 +108,7 @@ def top(current):
         return f'<a href="{href}"{cur}>{label}</a>'
 
     return f"""    <a class="skip" href="#main">Skip to content</a>
-    <p class="mp-proto">Prototype redesign for review. All content is from <a href="https://www.malachipatton.com/" target="_blank" rel="noopener">malachipatton.com</a>.</p>
+    <p class="mp-proto">Draft redesign. The text comes from <a href="https://www.malachipatton.com/" target="_blank" rel="noopener">malachipatton.com</a> and Malachi's resume.</p>
     <header class="mp-top">
       <div class="mp-top__in">
         <a class="mp-logo" href="/malachi/">Malachi Patton<span>Advertising · NYC</span></a>
@@ -127,7 +127,7 @@ def top(current):
 def foot():
     return f"""    <footer class="mp-foot">
       <div class="mp-foot__in">
-        <p class="eyebrow" style="color:#a8a49b">Let's talk</p>
+        <p class="eyebrow" style="color:#a8a49b">Contact</p>
         <p class="display"><a href="mailto:{EMAIL}">{E(EMAIL)}</a></p>
         <div class="mp-foot__row">
           <span>Malachi Patton · New York City</span>
@@ -201,7 +201,7 @@ PROJECTS.append(dict(
     slug="the-black-canon", src=s, title="The Black Canon",
     kind="Client campaign · Film", badge="Produced",
     line="Moments Frozen In Time.",
-    summary="A two-film campaign that makes people care about an archive of Black art, film and history they didn't know existed.",  # rephrased from his Problem section
+    summary="Two films for The Black Canon, an archive of Black art, film and history. The task was making people care about something they didn't know existed, without the work feeling like a history lesson.",  # his Problem section
     cover=None, cover_video=V[1],
     facts=[
         ("Client", "The Black Canon"),
@@ -267,8 +267,8 @@ F = P[s]["images"]
 PROJECTS.append(dict(
     slug="fentanyl", src=s, title="Fentanyl Project",
     kind="Public awareness · Posters", badge=None,
-    line="Typography that carries the entire message.",  # from his Solution: "I wanted the typography to carry the entire message"
-    summary="Three typography-only posters for New Yorkers aged 18–40, each showing a hidden way fentanyl reaches people: injection, pills and powder.",  # condensed from his Solution and Target Audience
+    line="I wanted the typography to carry the entire message.",  # his Solution, verbatim
+    summary="Three posters for New Yorkers aged 18 to 40, one each for injection, pills and powder, the ways people can be exposed to fentanyl without knowing it.",  # condensed from his Solution and Target Audience
     cover=P[s]["cover_image"],
     facts=[
         ("Audience", "Adults aged 18–40 in NYC"),
@@ -282,7 +282,7 @@ PROJECTS.append(dict(
                                        (F[2], "Fentanyl poster: type shaped into a pile of powder")])],
     sections=[
         ("The problem", [para(s, "According to the NYC Department")]),
-        ("Why fentanyl", [para(s, "For this campaign, I selected fentanyl")]),
+        ("Why I chose fentanyl", [para(s, "For this campaign, I selected fentanyl")]),
         ("The solution", [para(s, "For this campaign I wanted the typography")
                           .replace("Rather than relying on graphic image I wanted the words themselves construct",
                                    "Rather than relying on a graphic image, I wanted the words themselves to construct")]),
@@ -295,7 +295,7 @@ C = P[s]["images"]
 PROJECTS.append(dict(
     slug="citytechlink", src=s, title="CityTechLink",
     kind="Product · AI Hackathon", badge="3rd place",
-    line="Turning the commute into study time.",  # rephrased from his Overview
+    line="A concept that turns commutes into study sessions, with AI-generated lessons and peer matching.",  # resume bullet
     summary=para(s, "City Tech students spend hours"),
     cover=P[s]["cover_image"],
     facts=[
@@ -320,7 +320,7 @@ PROJECTS.append(dict(
     gallery2=[dict(cols=2, items=[(C[2], "Commute Hub display at Jay Street–MetroTech station"),
                                   (C[3], "CityTechLink interface: “Play together. Talk only if you want.”")])],
     role=["Built and presented a working prototype, PRD and pitch video in under 24 hours using Claude, ChatGPT, Gemini, Lovable and Luma."],  # resume
-    extra2=[("How it's built", [para(s, "The platform is powered by four AI")])],
+    extra2=[("The AI behind it", [para(s, "The platform is powered by four AI")])],
     outcome=[para(s, "CityTechLink was developed in under 24 hours")],
     extra=[("Deliverables", [para(s, "Live clickable prototype")])],
     credits=[("Team", "Malachi Patton, Valeria Lee, Vicky Dominguez")], credits_by_role=True,
@@ -330,7 +330,7 @@ PROJECTS.append(dict(
 s = "ohg-campaign"
 O = P[s]["images"]
 PROJECTS.append(dict(
-    slug="obesity-without-stigma", src=s, title="Obesity Without Stigma",  # resume name; "OHG Campaign" on his site
+    slug="obesity-without-stigma", src=s, title="Obesity Without Stigma",  # resume name; "Obesity Without Stigma Campaign" on his site
     kind="Health campaign · Omnicom Health", badge="2nd place",
     line="Small steps add up.",  # headline from his posters
     summary=para(s, "Inspire patients and HCPs").replace("HCPs", "healthcare providers (HCPs)"),
@@ -349,12 +349,12 @@ PROJECTS.append(dict(
         ("Strategic idea", [para(s, "Our strategy centered")]),
         ("Execution", [para(s, "To bring the idea to life")]),
     ],
-    gallery=[dict(cols=3, items=[(O[1], "OHG poster: doctor and patient shaking hands"),
-                                 (O[2], "OHG poster: “Small steps add up”"),
-                                 (O[4], "OHG recipe card")], videos=[]),
-             dict(cols=1, items=[(O[0], "OHG rewards app screens")], videos=[(P[s]["videos"][0], "OHG campaign video")]),
-             dict(cols=3, items=[(O[5], "OHG poster at a subway entrance"), (O[6], "OHG digital billboard on the street"),
-                                 (O[7], "OHG social post")])],
+    gallery=[dict(cols=3, items=[(O[1], "Obesity Without Stigma poster: doctor and patient shaking hands"),
+                                 (O[2], "Obesity Without Stigma poster: “Small steps add up”"),
+                                 (O[4], "Obesity Without Stigma recipe card")], videos=[]),
+             dict(cols=1, items=[(O[0], "Obesity Without Stigma rewards app screens")], videos=[(P[s]["videos"][0], "Obesity Without Stigma campaign video")]),
+             dict(cols=3, items=[(O[5], "Obesity Without Stigma poster at a subway entrance"), (O[6], "Obesity Without Stigma digital billboard on the street"),
+                                 (O[7], "Obesity Without Stigma social post")])],
     outcome=["2nd place, Omnicom Health Brand Challenge."],  # resume
     extra=[("Reflection", [para(s, "This project strengthened")])],
     credits=[("COMD team", "Erika Maza, Melissa Marana, Shay Paz, Miranda Norris, Amir Gamble and Malachi Patton")],
@@ -367,8 +367,8 @@ I = P[s]["images"]
 PROJECTS.append(dict(
     slug="invisible-poverty", src=s, title="Invisible Poverty",
     kind="Awareness campaign · Photography", badge=None,
-    line="Making the invisible visible.",  # from his overview
-    summary="An awareness campaign that humanizes student poverty through documentary-style photography and data-driven facts.",  # condensed from his overview
+    line="My project is focused on invisible poverty, specifically student poverty.",  # his overview (comma added)
+    summary="An awareness campaign about students who struggle to cover basic needs, told with documentary-style photography and facts.",  # condensed from his overview
     cover=P[s]["cover_image"],
     facts=[
         ("My role", "Solo project, full creative control"),
@@ -397,7 +397,7 @@ PROJECTS.append(dict(
     slug="nike", src=s, title="Nike: Play for the World",
     kind="Spec campaign · Posters", badge=None,
     line=para(s, "When the ball becomes the world").split(".")[0] + ".",
-    summary="A poster series that connects each athlete's moment of action to the world they represent.",  # condensed from his Solution
+    summary="Four posters that tie each athlete's moment of action to the world they represent.",  # condensed from his Solution
     cover=P[s]["cover_image"],
     facts=[
         ("Audience", "Performance-driven high school and emerging professional athletes"),
@@ -413,10 +413,132 @@ PROJECTS.append(dict(
         ("The solution", [para(s, "The solution that I have")
                           .replace("The solution that I have for this problem is by visually integrating",
                                    "My solution visually integrates")]),
-        ("Why it matters", [para(s, "When the ball becomes the world")]),
+        ("Why it's important", [para(s, "When the ball becomes the world")]),
     ],
 ))
 
+
+# ---------- plain-language rewrites ----------
+# Malachi likely drafted some of his write-ups with AI. These rewrite them in plain
+# language: same facts and ideas, none of the slogan-y phrasing. The originals stay
+# in source.json. Lines that are actual campaign copy (poster headlines, taglines)
+# are left as he wrote them.
+
+REWRITES = {
+    "tallied": dict(
+        summary="A civic reporting service for the 2.5 million New Yorkers who can't reach the city online, run through the corner shops they already walk into.",
+        sections=[
+            ("The brief", ["The NYC Office of Technology and Innovation asked how New Yorkers and city government could interact more easily. We picked potholes as the test case, and New Yorkers without digital access as the audience."]),
+            ("The problem", ["About 2.5 million New Yorkers can't fully use the city's apps and websites. They're often the people most affected by a broken street, and the least able to report it.",
+                             "Even when someone does file a report, they rarely hear what happened to it. If nobody answers, people stop reporting, and the city loses track of its own streets."]),
+            ("The insight", [("q", "The city already has a trusted network it isn't using."),
+                             "New York has about 13,000 bodegas, laundromats and barbershops. They stay open late, the staff speak the languages of the block, and people trust them because they aren't the government. That matters for anyone who avoids city offices.",
+                             "The city has done this before. A Department of Health program paid corner shops $500 each to act as civic infrastructure, so we were building on a relationship that already works."]),
+            ("How it works", ["1. Report it. At the counter, you fill in a paper slip saying where the problem is and what it is, feed it into a small scanner and keep a numbered stub. You don't need an app, a name or an ID. The person behind the counter can read the slip aloud, help fill it in and speak your language.",
+                              "2. The city handles it. The report goes into 311 and on to the Department of Transportation, the way reports already do. There's no new agency or database. The scanner is the only new object in the whole system.",
+                              "3. The block sees the result. After the repair, the crew sprays a temporary stencil on the spot: “Fixed by a neighbor.” Your stub number shows up on a screen in the shop window, so the whole street sees that the city responded."]),
+            ("The hardest part to design", ["The window screen has four statuses: Heard, Checked, Fixed and Bigger job.",
+                                            "Most civic trackers only ever show successes, and people learn to ignore them. Including the outcomes where nothing has been fixed yet is what makes “Fixed” believable. It's the decision I'd defend hardest in the project."]),
+            ("The identity", ["The name is past tense on purpose. The city can't promise every repair, but it can promise your report was counted. The logo is a tally: four strokes for reports, and a fifth across them once they're answered. It has three states: Said, Heard and Answered.",
+                              "The five colors each come from something on the street: city blue (#1B44E8) for the city, signal orange (#F5821F) for cones, vests and repairs in progress, street yellow (#FFD60A) for road paint, asphalt navy (#0B2149) for the road, and slip cream (#F4F1EA) for the paper slip.",
+                              "Archivo Black is used on signs, stencils and anything read from a distance. Public Sans is used on the slip and anything read up close."]),
+        ],
+        sections2=[
+            ("The campaign", ["Six posters, in English, Spanish, Bengali, Chinese, Russian and Arabic. Each one was designed in its own script instead of being translated at the end, and the Arabic runs right to left.",
+                              "Each poster goes where its language is spoken: Bengali in Parkchester, Russian in Brighton Beach, Chinese in Sunset Park, Spanish on Fordham Road and Arabic on Victory Boulevard. The campaign also includes the window decal, a billboard, the slip and stub, the shop-window screens and the street stencil."]),
+        ],
+        role=["I co-designed the brand and campaign. My parts:",
+              ("ul", ["The window decal. It has to be recognizable from across the sidewalk, in a shop window already full of lottery, ATM and EBT signs, so I designed it as one system with the posters.",
+                      "The color system, including the case for work-zone orange over the original yellow.",
+                      "The name, TALLIED.",
+                      "The final presentation."])],
+        outcome=["We won the Audience Award, voted on by about 140 attendees, none of them competing designers. The service is meant for ordinary New Yorkers, so a general audience's vote was the right kind of win."],
+    ),
+    "the-black-canon": dict(
+        summary="Two films for The Black Canon, an archive of Black art, film and history. Few people knew it existed, and we had to make them care without it feeling like a history lesson.",
+        sections=[
+            ("The problem", ["The Black Canon holds an important archive of Black art, film and history, but hardly anyone knows about it. Without visibility, it can't attract donors."]),
+            ("The idea", ["We presented the archive as a source of original ideas rather than a record of the past. Our research looked at how the Getty Foundation and the Schomburg Center use their archives to inspire artists. As AI-generated content spreads, real cultural history becomes more valuable.",
+                          "That led to two films. The first is set inside the archive, among its records, posters and photographs. The second puts young Black New Yorkers alongside the figures who came before them, to show the history is still being passed down."]),
+        ],
+        role=["I was one of three copywriters. I helped with research, wrote scripts and storyboards, and supported production on set.",
+              ("ul", ["Wrote scripts and ad copy for the digital and social campaign.",
+                      "Presented concepts to the client with the creative team, and turned revisions around the same or next day.",
+                      "Worked on both films from pre-production through the shoot, and shot video on set."])],
+        outcome=["The client chose both films, and both were produced."],
+    ),
+    "reply": dict(
+        line="A noise-complaint service that always tells you what happened.",
+        summary="REPLY. tells New Yorkers what came of their noise complaint, including when nothing could be done.",
+        sections=[
+            ("The challenge", ["New Yorkers file about 610,000 noise complaints a year, more than any other kind of complaint (NYC Open Data, 311). Most people who file one never find out what happened.",
+                               "The brief was to design a noise-complaint solution that gives people closure."]),
+            ("The solution", ["REPLY. tells you what happened, including when nothing did. For example: an officer arrived at 5:42 AM, the noise had already stopped, and under the noise code no violation could be issued. That's a worse outcome than a ticket, but a better experience than hearing nothing.",
+                              "The name is the one thing the city never does. The period is the logo, and it stands for an ending, which every complaint should get."]),
+            ("Strategy", ["Most responses to this brief build a status tracker. An honest tracker for this system would read Received, Routed, Closed, no violation observed: a dead end. I made that dead end the design problem.",
+                          "The two posters work as opposites. The first holds back: a faint 21,466 sits behind a small orange 137, so you see the scale of the failure before you read anything. The second says it plainly on flat orange, “You filed. Here’s what happened.”, and includes a line most campaigns wouldn't run: “Even when the answer is that nothing was done.”"]),
+        ],
+        sections2=[
+            ("The system", ["Blue and orange come from the New York City flag and the subway. Orange stands for the complaint and blue for the answer.",
+                            "Archivo Black is the display face, and IBM Plex Mono handles data and captions, since the service is really a record of what happened. Each surface uses two type sizes, one left margin and five colors.",
+                            "Every number is sourced where it appears, citing NYC Open Data and the State Comptroller's audits."]),
+        ],
+    ),
+    "fentanyl": dict(
+        sections=[
+            ("The problem", ["Provisional data from the NYC Department of Health and Mental Hygiene shows 441 overdose deaths in the first quarter of 2025 alone. Overdose deaths are down from their peak, but fentanyl is still a central driver of them.",
+                             "It's especially dangerous because it's often mixed into other drugs without the user knowing. Someone may think they're taking a familiar drug or a single pill, with no way to tell it contains fentanyl."]),
+            ("Why I chose fentanyl", ["Fentanyl is still a leading cause of overdose deaths in New York City, even as the totals fall. A lot of the risk comes from people taking it without knowing. You can't see or detect it, so the campaign has to show how hidden and immediate the danger is."]),
+            ("The solution", ["I let the type make the image. Each of the three posters covers one way people are exposed without knowing it: injection, pills and powder. The text is shaped into each form, so the words and the picture are the same thing.",
+                              "Scale, weight and placement pick out the key words so they register first. I wanted the posters to be direct without being sensational."]),
+        ],
+    ),
+    "citytechlink": dict(
+        summary="City Tech students spend hours a week on the train with nothing to do. CityTechLink turns that into study time, with AI-generated study sessions, real-time matching with classmates, and a Commute Hub for students riding the same line.",
+        sections=[
+            ("The problem", ["City Tech is a commuter school. The average student spends 47 minutes getting to campus each way, which adds up to more than 500 hours a year of unstructured time on the train. Even though they ride the same trains to the same place, students arrive feeling isolated and disconnected.",
+                             "When we talked to classmates, three complaints kept coming up: the commute feels like wasted time, it's lonely even with other students around, and the sense of community stops at the campus door."]),
+            ("Our thinking", ["The commute happens anyway, so we didn't ask students to change their routine. We asked what that time could feel like instead.",
+                              "We also knew nobody wants to approach strangers on a morning train with their headphones in. Everything had to be low pressure, optional and in the student's control. That led to two parts, one digital and one physical, that feed into the same experience."]),
+            ("The solution", [("h", "Track 1: The app"),
+                              "The app uses AI to match students on the same subway line in real time, for shared games and study sessions with no in-person contact. Its main feature, Smart Study Sessions, reads a student's syllabus and builds a quiz around their next exam or deadline. Students are matched by major, current courses and subway line, so the matches feel relevant.",
+                              "Students can also join optional games: head-to-head quizzes, group puzzles and trivia. Everything is silent by default, and voice and chat only turn on if the student chooses."]),
+        ],
+        sections2=[("", [("h", "Track 2: The Commute Hub"),
+                         "The Commute Hub is a concept for a digital display at Jay Street–MetroTech station. It shows how many City Tech students are in transit, the day's leaderboard from the app, and a challenge to join before the train arrives. A QR code brings new users to the app.",
+                         "The display builds awareness on the platform, and the app carries the experience onto the train."])],
+        extra2=[("The AI behind it", ["Four AI pieces power the platform: a language model that reads syllabi and writes study content, a matching algorithm that pairs students by route and classes, an AI video system for onboarding, and a display engine that updates the Hub screen with live activity."])],
+        outcome=["We built CityTechLink in under 24 hours at a two-day AI Design Hackathon hosted by Designpreneurs with COMD at NYC College of Technology. It placed 3rd."],
+    ),
+    "obesity-without-stigma": dict(
+        summary="A campaign to get patients and healthcare providers to treat obesity earlier and medically, by taking away the stigma around it.",
+        sections=[
+            ("The problem", ["Obesity is often treated as a question of willpower rather than a chronic medical condition. That stigma keeps patients from seeking treatment and keeps doctors from stepping in early, so care gets delayed until things are more serious.",
+                             "We needed to move the conversation from blame to medicine."]),
+            ("The insight", ["Through research and team discussion, we found that many patients believe their condition is entirely their own fault. That belief leads to shame, avoidance and delayed treatment."]),
+            ("Strategic idea", ["We positioned obesity as a treatable medical condition. The campaign makes medical treatment feel normal and encourages patients to raise it with their doctors sooner. The tone had to be supportive, never corrective."]),
+            ("Execution", ["We built a reward system that rewards patients for real, medically guided steps, like booking an appointment or starting a care plan. Rewarding small wins makes treatment feel less overwhelming and makes acting early feel doable."]),
+        ],
+        extra=[("Reflection", ["This project showed me how much tone and framing matter when you talk about a sensitive health condition, and that the strategy has to be clear before the visuals can be."])],
+    ),
+    "invisible-poverty": dict(
+        sections=[
+            ("Overview", ["This project is about student poverty: students who can't afford their basic needs while they're in school. The campaign uses documentary-style photography and data to make that struggle visible and to push back on the idea that it doesn't happen. I had full creative control."]),
+            ("Strategy", ["The campaign opens with facts to correct common misconceptions, then gets quieter and more personal through individual stories and photos. That way it informs people first and then connects with them.",
+                          "It includes a series of posters and billboards built around documentary-style photography, plus a website with more information about the campaign."]),
+        ],
+    ),
+    "nike": dict(
+        sections=[
+            ("The problem", ["Nike already owns performance. The challenge was to show that sport is bigger than any one athlete. Events like the Olympics celebrate unity, but most sports marketing still focuses on personal achievement. I wanted to show that when athletes compete, they represent something larger than themselves."]),
+            ("Audience", ["Performance-driven athletes who care about both personal excellence and the wider world. That includes high school students and emerging pros who live in digital culture and see their sport as part of their identity."]),
+            ("The solution", ["I put the world into the moment of play. Instead of showing athletes as isolated figures, each poster ties their action to the world they represent. Selective color, like the yellow highlight, shows their energy reaching past them, and highlighting the gear shows Nike as what connects athletes to the world they play for."]),
+            ("Why it's important", ["Once the ball is the world, each game is about more than one athlete or one medal, and Nike is the brand that connects them to it."]),
+        ],
+    ),
+}
+for _p in PROJECTS:
+    _p.update(REWRITES.get(_p["slug"], {}))
 
 ORDER = ["tallied", "the-black-canon", "obesity-without-stigma", "reply", "citytechlink", "fentanyl", "invisible-poverty", "nike"]
 PROJECTS.sort(key=lambda p: ORDER.index(p["slug"]))
@@ -518,7 +640,7 @@ def project_page(p, nxt):
     nxt_cover = (CARD_COVERS.get(nxt["slug"]) or ([{"url": nxt["cover"]}] if nxt.get("cover") else []))
     nxt_media = img_tag(nxt_cover[0], "", sizes="(max-width: 720px) 100vw, 40vw") if nxt_cover else ""
     return (
-        head(f'{p["title"]} — Malachi Patton, Advertising', p["summary"], f'/malachi/work/{p["slug"]}/', og)
+        head(f'{p["title"]} | Malachi Patton', p["summary"], f'/malachi/work/{p["slug"]}/', og)
         + top("work")
         + f"""    <main id="main">
       <header class="cs-head">
@@ -544,7 +666,7 @@ def home_page():
     home = SRC["home"]["sections"]
     cards = "".join(card(p, i + 1, featured=(i == 0)) for i, p in enumerate(PROJECTS))
     return (
-        head("Malachi Patton — Advertising, New York City",
+        head("Malachi Patton | Visual Designer & Copywriter, NYC",
              "Malachi Patton is a visual designer and copywriter in New York City, working in advertising. BFA in Communication Design, NYC College of Technology (CUNY).",
              "/malachi/", wix(CARD_COVERS["tallied"][0]["url"], 1200))
         + top("home")
@@ -553,7 +675,7 @@ def home_page():
         <p class="eyebrow">Advertising · New York City</p>
         <h1 class="display">Malachi Patton<em>.</em></h1>
         <div class="mp-hero__row">
-          <p class="mp-hero__lede">I write, design and build strategy for advertising that tells stories, inspires action, and builds relationships between brands and their audiences.</p>
+          <p class="mp-hero__lede">I'm a designer and copywriter. I take campaigns from the idea and the words through to the finished visuals.</p>
           <p class="mp-hero__meta">Visual designer &amp; copywriter. BFA in Communication Design, New York City College of Technology (CUNY), 2026. <a href="/malachi/about/">About me</a> · <a href="{RESUME}" target="_blank" rel="noopener">Resume (PDF)</a></p>
         </div>
       </section>
@@ -567,8 +689,8 @@ def home_page():
       <div class="mp-grid">
 {cards}      </div>
       <a class="mp-band" href="/malachi/photography/">
-        <div><p class="eyebrow">Also</p><p class="display">Photography →</p>
-        <p class="mp-band__line">Photography has taught me how to pay attention to detail, capture emotion, and tell stories through visuals.</p></div>
+        <div><p class="eyebrow">Photography</p><p class="display">See the photos&nbsp;→</p>
+        <p class="mp-band__line">A selection of my photography.</p></div>
         <div class="mp-band__strip">{"".join(img_tag(im, "", sizes="200px") for im in [PH[i] for i in (4, 16, 27, 41)])}</div>
       </a>
     </main>
@@ -593,14 +715,13 @@ def photo_page():
     picks = "".join(btn(i) for i in PH_PICKS)
     rest = "".join(btn(i) for i in PH_REST)
     return (
-        head("Photography — Malachi Patton", "Photography by Malachi Patton, New York City.", "/malachi/photography/",
+        head("Photography | Malachi Patton", "Photography by Malachi Patton, New York City.", "/malachi/photography/",
              wix(PH[4]["url"], 1200))
         + top("photography")
         + f"""    <main id="main">
       <header class="ph-head">
-        <p class="eyebrow">Photography</p>
-        <h1 class="display">The vision behind the frame.</h1>
-        <p class="cs-head__line">Photography has taught me how to pay attention to detail, capture emotion, and tell stories through visuals. It allows me to see the world from different perspectives and understand how a single image can communicate a powerful message.</p>
+        <h1 class="display">Photography</h1>
+        <p class="cs-head__line">Photography taught me to pay attention to detail, catch emotion and see how much a single image can say.</p>
       </header>
       <div class="ph-grid">{picks}</div>
       <details class="ph-more">
@@ -662,7 +783,7 @@ def about_page():
     growth = "I hope" + growth
     intro = vision["paragraphs"][0].replace(" ", " ").replace("  ", " ").strip()
     return (
-        head("About — Malachi Patton, Advertising", intro, "/malachi/about/", wix(portrait["url"], 1200))
+        head("About | Malachi Patton", intro, "/malachi/about/", wix(portrait["url"], 1200))
         + top("about")
         + f"""    <main id="main">
       <div class="ab">
@@ -677,15 +798,14 @@ def about_page():
           </ul>
         </div>
         <div>
-          <p class="eyebrow">About</p>
-          <h1 class="display">Hi, I'm Malachi.</h1>
+          <h1 class="display">About</h1>
           <div class="cs-text">
-            <p>{E(intro)}</p>
-            <h3>My mission</h3>
-            <p>{E(mission1)}</p>
-            <h3>Why photography</h3>
-            <p>{E(photo_part)}</p>
-            <p>{E(growth)}</p>
+            <p>I'm Malachi Patton, a designer and copywriter in New York. I'm interested in advertising, marketing, photography and visual storytelling. I studied Communication Design at New York City College of Technology (City Tech) in Brooklyn, where I learned design principles, concept development and creative problem-solving.</p>
+            <h3>What I want to do</h3>
+            <p>I want to make advertising that people actually connect with. To me, a good campaign tells a story and builds a real relationship between a brand and its audience, beyond selling something. I try to bring creative thinking and strategy together to make work people notice and remember.</p>
+            <h3>Photography</h3>
+            <p>Photography shapes how I approach advertising. It taught me to pay attention to detail, catch emotion and see how much a single image can say. I bring that to campaign work.</p>
+            <p>I want to keep growing as a creative and help brands show what they stand for in ways people care about.</p>
           </div>
           <ul class="cs-links"><li><a class="btn btn--solid" href="/malachi/#work">See the work</a></li><li><a class="btn" href="{RESUME}" target="_blank" rel="noopener">Resume (PDF)</a></li><li><a class="btn" href="mailto:{EMAIL}">Email me</a></li></ul>
         </div>
