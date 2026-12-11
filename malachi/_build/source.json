@@ -1,0 +1,3572 @@
+{
+  "site": {
+    "name": "Malachi Patton",
+    "site_title_suffix": "Advertising Portfolio",
+    "domain": "https://www.malachipatton.com",
+    "nav": [
+      {
+        "text": "Home",
+        "href": "https://www.malachipatton.com"
+      },
+      {
+        "text": "About",
+        "href": "https://www.malachipatton.com/about"
+      },
+      {
+        "text": "Portfolio",
+        "href": "https://www.malachipatton.com/portfolio"
+      }
+    ],
+    "header": {
+      "logo_text": "Malachi Patton",
+      "logo_href": "https://www.malachipatton.com",
+      "note": "Header has an SVG logo/vector linking to home (not extracted as image) plus text \"Malachi Patton\"; hamburger menu labels \"Menu\"/\"Close\" on mobile."
+    },
+    "email": "Kai60219@gmail.com",
+    "location": "New York City",
+    "socials": [
+      {
+        "name": "Linkedin",
+        "href": "http://www.linkedin.com/in/malachi-patton-b769b7341",
+        "icon": "https://static.wixstatic.com/media/11062b_7cf73902d06c4f3685c379a21c6c8285~mv2.png"
+      },
+      {
+        "name": "Instagram",
+        "href": "https://www.instagram.com/kaiiiii_24/",
+        "icon": "https://static.wixstatic.com/media/11062b_55e4be1e75564866b6c28290f9a9d271~mv2.png"
+      }
+    ],
+    "footer": {
+      "name": "Malachi Patton",
+      "email": "Kai60219@gmail.com",
+      "location": "New York City",
+      "links": [
+        {
+          "text": "Privacy Policy",
+          "href": "https://www.malachipatton.com/privacy-policy"
+        },
+        {
+          "text": "Accessibility Statement",
+          "href": "https://www.malachipatton.com/accessibility-statement"
+        }
+      ],
+      "newsletter_form": {
+        "heading": "Stay Connected with Me",
+        "fields": [
+          {
+            "label": "Email",
+            "required": true
+          }
+        ],
+        "submit": "Submit"
+      },
+      "copyright": "© 2026 by Malachi Patton. Powered and secured by Wix",
+      "copyright_link": {
+        "text": "Wix",
+        "href": "https://www.wix.com"
+      },
+      "background_video": {
+        "note": "Wix stock video (11062b_ prefix) used as footer/strip background on every page",
+        "poster": "https://static.wixstatic.com/media/11062b_77e4ecb9bd3d430b94415e3b5fe4ae79f000.jpg",
+        "urls": {
+          "1080p": "https://video.wixstatic.com/video/11062b_77e4ecb9bd3d430b94415e3b5fe4ae79/1080p/mp4/file.mp4",
+          "720p": "https://video.wixstatic.com/video/11062b_77e4ecb9bd3d430b94415e3b5fe4ae79/720p/mp4/file.mp4",
+          "480p": "https://video.wixstatic.com/video/11062b_77e4ecb9bd3d430b94415e3b5fe4ae79/480p/mp4/file.mp4"
+        }
+      }
+    },
+    "page_titles": {
+      "home": "Home | Advertising Portfolio",
+      "about": "About | Advertising Portfolio",
+      "portfolio": "Portfolio | Advertising Portfolio",
+      "collection:portfolio": "Advertising Projects",
+      "collection:ai-design-hackathon": "AI Design: Hackathon",
+      "collection:photography": "Photography",
+      "collection:figma-challenge": "CIVIC BY DESIGN",
+      "project:ohg-campaign": "OHG Campaign | Advertising Portfolio",
+      "project:invisible-poverty": "Invisible Poverty | Advertising Portfolio",
+      "project:nike": "Nike: Play for the World | Advertising Portfolio",
+      "project:fentanyl-project": "Fentanyl Project | Advertising Portfolio",
+      "project:the-black-canon-moments-frozen-in-time": "The Black Canon: Moments Frozen In Time | Advertising Portfolio",
+      "project:citytechlink": "CityTechLink | Advertising Portfolio",
+      "project:photography": "Photography | Advertising Portfolio",
+      "project:tallied": "TALLIED | Advertising Portfolio",
+      "project:civic-by-design": "Figma Challenge - RELPY. | Advertising Portfolio",
+      "privacy-policy": "Privacy Policy | Advertising Portfolio",
+      "accessibility-statement": "Accessibility Statement | Advertising Portfolio"
+    }
+  },
+  "home": {
+    "url": "https://www.malachipatton.com/",
+    "sections": [
+      {
+        "name": "hero",
+        "heading": {
+          "tag": "h1",
+          "text": "Creative Visions in Advertising and Photography"
+        },
+        "button": {
+          "text": "Get Started",
+          "href": "https://www.malachipatton.com/about"
+        },
+        "image": {
+          "url": "https://static.wixstatic.com/media/d267ea_ae9f37bf4a4a43a0bddd3529b79bf1da~mv2.jpg",
+          "alt": "B&W Bridge.jpg"
+        }
+      },
+      {
+        "name": "about-strip",
+        "heading": {
+          "tag": "h2",
+          "text": "About Me"
+        },
+        "button": {
+          "text": "Explore My Work",
+          "href": "https://www.malachipatton.com/portfolio"
+        },
+        "background_video": {
+          "note": "Same Wix stock video as footer",
+          "urls": {
+            "1080p": "https://video.wixstatic.com/video/11062b_77e4ecb9bd3d430b94415e3b5fe4ae79/1080p/mp4/file.mp4",
+            "720p": "https://video.wixstatic.com/video/11062b_77e4ecb9bd3d430b94415e3b5fe4ae79/720p/mp4/file.mp4",
+            "480p": "https://video.wixstatic.com/video/11062b_77e4ecb9bd3d430b94415e3b5fe4ae79/480p/mp4/file.mp4"
+          }
+        }
+      },
+      {
+        "name": "vision",
+        "image": {
+          "url": "https://static.wixstatic.com/media/d267ea_3a8b44162561413d9ed90e8e1d23fb4d~mv2.jpg",
+          "alt": "Malachi_Patton_edited.jpg"
+        },
+        "heading": {
+          "tag": "h3",
+          "text": "The Vision Behind The Frame"
+        },
+        "paragraphs": [
+          "My name is Malachi Patton, and I am a creative designer with a strong interest in advertising, marketing, photography and visual storytelling. I recently graduated from  New York City College of Technology (City Tech) in Brooklyn, where I've developed a solid foundation in design principles, concept development, and creative problem-solving. "
+        ]
+      },
+      {
+        "name": "contact",
+        "image": {
+          "url": "https://static.wixstatic.com/media/88aac0_3cc8a9c313e645af8c49393dc686766f~mv2.jpg",
+          "alt": ""
+        },
+        "heading": {
+          "tag": "h3",
+          "text": "Connect With Me"
+        },
+        "form": {
+          "fields": [
+            {
+              "label": "First name",
+              "required": true
+            },
+            {
+              "label": "Last name",
+              "required": true
+            },
+            {
+              "label": "Email",
+              "required": true
+            },
+            {
+              "label": "Phone",
+              "required": false
+            },
+            {
+              "label": "Message",
+              "required": false
+            }
+          ],
+          "submit": "Submit"
+        }
+      }
+    ],
+    "hero_image": "https://static.wixstatic.com/media/d267ea_ae9f37bf4a4a43a0bddd3529b79bf1da~mv2.jpg"
+  },
+  "about": {
+    "url": "https://www.malachipatton.com/about",
+    "heading": {
+      "tag": "h3",
+      "text": "My Mission"
+    },
+    "button": {
+      "text": "Discover My Work",
+      "href": "https://www.malachipatton.com"
+    },
+    "paragraphs": [
+      "My mission in advertising is to create meaningful and impactful communication that connects with people on a deeper level. I believe advertising is more than selling products or services. I believe it is about telling stories, inspiring action, and building relationships between brands and their audiences. Through creative thinking and strategic problem-solving, I strive to develop campaigns that are both memorable and effective. My mission is to also combine creativity and strategy to produce work that not only captures attention but also leaves a great impression.",
+      "My passion for photography plays a major role in my approach to advertising. Photography has taught me how to pay attention to detail, capture emotion, and tell stories through visuals. It allows me to see the world from different perspectives and understand how a single image can communicate a powerful message. I aim to combine this visual storytelling ability with strong advertising strategies to create work that resonates with audiences.​ I hope to continue growing as a creative professional while helping brands communicate their values and connect with audiences in meaningful ways."
+    ],
+    "images": [],
+    "note": "No images on the About page other than the shared footer background video/social icons. The second paragraph is a single <p> in the source; a zero-width space + nbsp sit between \"audiences.\" and \"I hope\"."
+  },
+  "portfolio": {
+    "url": "https://www.malachipatton.com/portfolio",
+    "collections_in_order": [
+      "portfolio",
+      "ai-design-hackathon",
+      "photography",
+      "figma-challenge"
+    ],
+    "cards": [
+      {
+        "title": "Advertising Projects",
+        "href": "https://www.malachipatton.com/portfolio-collections/portfolio",
+        "image": "https://static.wixstatic.com/media/d267ea_742a236d50a042a58277ed0bbb456ff7~mv2.png",
+        "alt": "Advertising Projects"
+      },
+      {
+        "title": "AI Design: Hackathon",
+        "href": "https://www.malachipatton.com/portfolio-collections/ai-design-hackathon",
+        "image": "https://static.wixstatic.com/media/d267ea_12319befdaaa4e9aaa9f22a77821c175~mv2.png",
+        "alt": "AI Design: Hackathon"
+      },
+      {
+        "title": "Photography",
+        "href": "https://www.malachipatton.com/portfolio-collections/photography",
+        "image": "https://static.wixstatic.com/media/nsplsh_4956614b6b73455a6d5a41~mv2_d_1638_2048_s_2.jpg",
+        "alt": "Photography"
+      },
+      {
+        "title": "CIVIC BY DESIGN",
+        "href": "https://www.malachipatton.com/portfolio-collections/figma-challenge",
+        "image": "https://static.wixstatic.com/media/d267ea_8e243630fb7c445083763ec87c818539~mv2.png",
+        "alt": "CIVIC BY DESIGN"
+      }
+    ]
+  },
+  "collections": [
+    {
+      "slug": "portfolio",
+      "url": "https://www.malachipatton.com/portfolio-collections/portfolio",
+      "title": "Advertising Projects",
+      "listing_title": "Advertising Projects",
+      "description": "",
+      "cover_image": "https://static.wixstatic.com/media/d267ea_742a236d50a042a58277ed0bbb456ff7~mv2.png",
+      "cover_alt": "Advertising Projects",
+      "projects": [
+        "ohg-campaign",
+        "invisible-poverty",
+        "nike",
+        "fentanyl-project",
+        "the-black-canon-moments-frozen-in-time"
+      ],
+      "page_title": "Advertising Projects"
+    },
+    {
+      "slug": "ai-design-hackathon",
+      "url": "https://www.malachipatton.com/portfolio-collections/ai-design-hackathon",
+      "title": "AI Design: Hackathon",
+      "listing_title": "AI Design: Hackathon",
+      "description": "",
+      "cover_image": "https://static.wixstatic.com/media/d267ea_12319befdaaa4e9aaa9f22a77821c175~mv2.png",
+      "cover_alt": "AI Design: Hackathon",
+      "projects": [
+        "citytechlink"
+      ],
+      "page_title": "AI Design: Hackathon"
+    },
+    {
+      "slug": "photography",
+      "url": "https://www.malachipatton.com/portfolio-collections/photography",
+      "title": "Photography",
+      "listing_title": "Photography",
+      "description": "",
+      "cover_image": "https://static.wixstatic.com/media/nsplsh_4956614b6b73455a6d5a41~mv2_d_1638_2048_s_2.jpg",
+      "cover_alt": "Photography",
+      "projects": [
+        "photography"
+      ],
+      "page_title": "Photography"
+    },
+    {
+      "slug": "figma-challenge",
+      "url": "https://www.malachipatton.com/portfolio-collections/figma-challenge",
+      "title": "CIVIC BY DESIGN",
+      "listing_title": "CIVIC BY DESIGN",
+      "description": "",
+      "cover_image": "https://static.wixstatic.com/media/d267ea_8e243630fb7c445083763ec87c818539~mv2.png",
+      "cover_alt": "CIVIC BY DESIGN",
+      "projects": [
+        "tallied",
+        "civic-by-design"
+      ],
+      "page_title": "CIVIC BY DESIGN"
+    }
+  ],
+  "projects": [
+    {
+      "slug": "ohg-campaign",
+      "collection": "portfolio",
+      "url": "https://www.malachipatton.com/portfolio-collections/portfolio/ohg-campaign",
+      "page_title": "OHG Campaign | Advertising Portfolio",
+      "title": "OHG Campaign",
+      "listing_title": "OHG Campaign",
+      "cover_image": "https://static.wixstatic.com/media/d267ea_74f4c42e11c341e7ae16a2d1bd76a29c~mv2.png",
+      "cover_alt": "OHG Campaign",
+      "hero_images": [
+        {
+          "url": "https://static.wixstatic.com/media/d267ea_74f4c42e11c341e7ae16a2d1bd76a29c~mv2.png",
+          "alt": "",
+          "width": 1150,
+          "height": 1151
+        }
+      ],
+      "details": [],
+      "text_blocks": [
+        {
+          "type": "heading",
+          "text": "OVERVIEW:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Inspire patients and HCPs to act upon obesity earlier, with medical treatment, removing stigma by empowering action."
+        },
+        {
+          "type": "heading",
+          "text": "AUDIENCE:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Individuals and communities seeking professional weight-loss support."
+        },
+        {
+          "type": "heading",
+          "text": "PROBLEM:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Obesity is often viewed as a matter of willpower rather than a chronic medical condition. This stigma discourages patients from seeking treatment and prevents healthcare providers from initiating early intervention. As a result, action is delayed until the condition becomes more severe. The real challenge was not just raising awareness, it was reframing the conversation from blame to medical legitimacy."
+        },
+        {
+          "type": "heading",
+          "text": "INSIGHT:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Through research and team discussion, we identified a key emotional barrier: many patients internalize stigma and believe their condition is entirely self-inflicted. This perception creates shame, avoidance, and delayed treatment. To inspire earlier action, the campaign needed to shift the narrative from personal fault to medical empowerment."
+        },
+        {
+          "type": "heading",
+          "text": "STRATEGIC IDEA:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Our strategy centered on repositioning obesity as a treatable medical condition, not a personal failure. By normalizing medical intervention and encouraging proactive conversations with healthcare providers, we aimed to empower patients to take action earlier. The tone needed to feel supportive, not corrective."
+        },
+        {
+          "type": "heading",
+          "text": "EXECUTION:"
+        },
+        {
+          "type": "paragraph",
+          "text": "To bring the idea to life, we introduced a gamified system that rewards patients for taking real, medically guided steps toward treatment such as scheduling an appointment or starting a care plan. Instead of framing treatment as something shame-driven or overwhelming, the reward structure reinforces progress and celebrates small wins. The goal was to shift the emotional experience from avoidance to momentum. By making early action feel achievable and supported, the campaign encourages patients to engage with healthcare providers sooner."
+        },
+        {
+          "type": "heading",
+          "text": "ROLE:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Copywriter & Designer of the first poster"
+        },
+        {
+          "type": "heading",
+          "text": "REFLECTION:"
+        },
+        {
+          "type": "paragraph",
+          "text": "This project strengthened my understanding of how messaging can influence behavior in healthcare contexts. I learned how critical tone and framing are when addressing sensitive conditions, and how strategic clarity must guide visual execution."
+        },
+        {
+          "type": "heading",
+          "text": "COMD TEAM:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Erika Maza, Melissa Marana, Shay Paz, Miranda Norris, Amir Gamble and Malachi Patton"
+        }
+      ],
+      "description_raw": "OVERVIEW:\nInspire patients and HCPs to act upon obesity earlier, with medical treatment, removing stigma by empowering action.\n\nAUDIENCE:\nIndividuals and communities seeking professional weight-loss support.\n\nPROBLEM:\nObesity is often viewed as a matter of willpower rather than a chronic medical condition. This stigma discourages patients from seeking treatment and prevents healthcare providers from initiating early intervention. As a result, action is delayed until the condition becomes more severe. The real challenge was not just raising awareness, it was reframing the conversation from blame to medical legitimacy.\n\nINSIGHT:\nThrough research and team discussion, we identified a key emotional barrier: many patients internalize stigma and believe their condition is entirely self-inflicted. This perception creates shame, avoidance, and delayed treatment. To inspire earlier action, the campaign needed to shift the narrative from personal fault to medical empowerment.\n\nSTRATEGIC IDEA:\nOur strategy centered on repositioning obesity as a treatable medical condition, not a personal failure. By normalizing medical intervention and encouraging proactive conversations with healthcare providers, we aimed to empower patients to take action earlier. The tone needed to feel supportive, not corrective.\n\nEXECUTION:\nTo bring the idea to life, we introduced a gamified system that rewards patients for taking real, medically guided steps toward treatment such as scheduling an appointment or starting a care plan. Instead of framing treatment as something shame-driven or overwhelming, the reward structure reinforces progress and celebrates small wins. The goal was to shift the emotional experience from avoidance to momentum. By making early action feel achievable and supported, the campaign encourages patients to engage with healthcare providers sooner.\n\nROLE:\nCopywriter & Designer of the first poster\n\nREFLECTION:\nThis project strengthened my understanding of how messaging can influence behavior in healthcare contexts. I learned how critical tone and framing are when addressing sensitive conditions, and how strategic clarity must guide visual execution.\n\nCOMD TEAM:\nErika Maza, Melissa Marana, Shay Paz, Miranda Norris, Amir Gamble and Malachi Patton",
+      "images": [
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_4f10e1e0f5634d4b89cc35387ad81922~mv2.png",
+          "alt": "Amir_d",
+          "title": "Amir_d",
+          "caption": "",
+          "width": 1289,
+          "height": 643
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_24bc0bc4e59c4837a37a99a317efbf01~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2880,
+          "height": 2880
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_eed37a6e1cd9416ea391af354c83a622~mv2.png",
+          "alt": "STAP_P",
+          "title": "STAP_P",
+          "caption": "",
+          "width": 560,
+          "height": 846
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_5417b0bc534b4adaafa9230dca6c5193~mv2.png",
+          "alt": "Landscape",
+          "title": "Landscape",
+          "caption": "",
+          "width": 1240,
+          "height": 832
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_0bbc014461d2410cb9e98ebe5f3d7aea~mv2.png",
+          "alt": "Miranda_d",
+          "title": "Miranda_d",
+          "caption": "",
+          "width": 660,
+          "height": 805
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_217c115fb521492ba6b66095100dd2a6~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 5266,
+          "height": 7900
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_68044124160f422e8fc6f5652174aa03~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3000,
+          "height": 4494
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_87dfbef123b144f293c904b2acd324f2~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3000,
+          "height": 3000
+        }
+      ],
+      "media_in_order": [
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_4f10e1e0f5634d4b89cc35387ad81922~mv2.png",
+          "alt": "Amir_d",
+          "title": "Amir_d",
+          "caption": "",
+          "width": 1289,
+          "height": 643
+        },
+        {
+          "kind": "video",
+          "video_id": "d267ea_42d8310339bc4b7e9831cbb45205366d",
+          "title": "Screen Recording 2026-12-02 134802",
+          "caption": "",
+          "poster": "https://static.wixstatic.com/media/d267ea_42d8310339bc4b7e9831cbb45205366df000.jpg",
+          "width": 2254,
+          "height": 1270
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_24bc0bc4e59c4837a37a99a317efbf01~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2880,
+          "height": 2880
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_eed37a6e1cd9416ea391af354c83a622~mv2.png",
+          "alt": "STAP_P",
+          "title": "STAP_P",
+          "caption": "",
+          "width": 560,
+          "height": 846
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_5417b0bc534b4adaafa9230dca6c5193~mv2.png",
+          "alt": "Landscape",
+          "title": "Landscape",
+          "caption": "",
+          "width": 1240,
+          "height": 832
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_0bbc014461d2410cb9e98ebe5f3d7aea~mv2.png",
+          "alt": "Miranda_d",
+          "title": "Miranda_d",
+          "caption": "",
+          "width": 660,
+          "height": 805
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_217c115fb521492ba6b66095100dd2a6~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 5266,
+          "height": 7900
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_68044124160f422e8fc6f5652174aa03~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3000,
+          "height": 4494
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_87dfbef123b144f293c904b2acd324f2~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3000,
+          "height": 3000
+        }
+      ],
+      "links": [],
+      "videos_detail": [
+        {
+          "kind": "video",
+          "video_id": "d267ea_42d8310339bc4b7e9831cbb45205366d",
+          "title": "Screen Recording 2026-12-02 134802",
+          "caption": "",
+          "poster": "https://static.wixstatic.com/media/d267ea_42d8310339bc4b7e9831cbb45205366df000.jpg",
+          "width": 2254,
+          "height": 1270,
+          "url": "https://video.wixstatic.com/video/d267ea_42d8310339bc4b7e9831cbb45205366d/1080p/mp4/file.mp4",
+          "available_qualities": {
+            "1080p": "https://video.wixstatic.com/video/d267ea_42d8310339bc4b7e9831cbb45205366d/1080p/mp4/file.mp4",
+            "720p": "https://video.wixstatic.com/video/d267ea_42d8310339bc4b7e9831cbb45205366d/720p/mp4/file.mp4",
+            "480p": "https://video.wixstatic.com/video/d267ea_42d8310339bc4b7e9831cbb45205366d/480p/mp4/file.mp4"
+          }
+        }
+      ],
+      "videos": [
+        "https://video.wixstatic.com/video/d267ea_42d8310339bc4b7e9831cbb45205366d/1080p/mp4/file.mp4"
+      ]
+    },
+    {
+      "slug": "invisible-poverty",
+      "collection": "portfolio",
+      "url": "https://www.malachipatton.com/portfolio-collections/portfolio/invisible-poverty",
+      "page_title": "Invisible Poverty | Advertising Portfolio",
+      "title": "Invisible Poverty",
+      "listing_title": "Invisible Poverty",
+      "cover_image": "https://static.wixstatic.com/media/d267ea_6e163df725f14fae8b1fe96e8dd04a9a~mv2.png",
+      "cover_alt": "Invisible Poverty",
+      "hero_images": [
+        {
+          "url": "https://static.wixstatic.com/media/d267ea_6e163df725f14fae8b1fe96e8dd04a9a~mv2.png",
+          "alt": "",
+          "width": 1152,
+          "height": 1152
+        }
+      ],
+      "details": [],
+      "text_blocks": [
+        {
+          "type": "heading",
+          "text": "PROJECT OVERVIEW:"
+        },
+        {
+          "type": "paragraph",
+          "text": "My project is focused on invisible poverty specifically student poverty. Student poverty is the experience of financial instability among students that affects their ability to meet basic needs while attending school. This campaign humanizes student poverty by making the invisible visible through documentary-style photography and data-driven facts, challenging the public's tendency to overlook the financial struggles students face while attending school. For this project I had full creative control."
+        },
+        {
+          "type": "heading",
+          "text": "STRATEGY:"
+        },
+        {
+          "type": "paragraph",
+          "text": "This awareness campaign aims for a data-driven/factual approach that destroys any misconceptions about student poverty. As the viewer engages with the work, the tone shifts into something more quiet, raw, and human through personal stories and imagery. This balance allows the project to both inform and emotionally connect with the audience. This project will contain a series of posters and billboards supported by documentary-style photography. Photography will be used to strengthen the overall message by creating a direct, human connection to the subject matter. I will also build a website that contains more information about this awareness campaign."
+        }
+      ],
+      "description_raw": "PROJECT OVERVIEW: \nMy project is focused on invisible poverty specifically student poverty. Student poverty is the experience of financial instability among students that affects their ability to meet basic needs while attending school. This campaign humanizes student poverty by making the invisible visible through documentary-style photography and data-driven facts, challenging the public's tendency to overlook the financial struggles students face while attending school. For this project I had full creative control.\n\nSTRATEGY:\nThis awareness campaign aims for a data-driven/factual approach that destroys any misconceptions about student poverty. As the viewer engages with the work, the tone shifts into something more quiet, raw, and human through personal stories and imagery. This balance allows the project to both inform and emotionally connect with the audience. This project will contain a series of posters and billboards supported by documentary-style photography. Photography will be used to strengthen the overall message by creating a direct, human connection to the subject matter. I will also build a website that contains more information about this awareness campaign.",
+      "images": [
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_2de1a1f1ce0b41c3a6dfb3776db58bc6~mv2.jpg",
+          "alt": "SP_poster1",
+          "title": "SP_poster1",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_614834234e734000a07bb124f027e291~mv2.jpg",
+          "alt": "SP_poster2",
+          "title": "SP_poster2",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_afda26c06e804c1791181e79cc75f027~mv2.jpg",
+          "alt": "SP_poster3",
+          "title": "SP_poster3",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_67ac1d5a339d46a88cfe90821a4e9dee~mv2.jpg",
+          "alt": "SP_poster4",
+          "title": "SP_poster4",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_57c043c5b88546b990b475197695d8e1~mv2.jpg",
+          "alt": "SP_poster5",
+          "title": "SP_poster5",
+          "caption": "",
+          "width": 1200,
+          "height": 1800
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_bb2bdecdb480498c8945779eb7181926~mv2.jpg",
+          "alt": "SP_bill_5",
+          "title": "SP_bill_5",
+          "caption": "",
+          "width": 2048,
+          "height": 1153
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_bbfcd27858034e00b954d33d79045d3d~mv2.jpg",
+          "alt": "SP_bill_4",
+          "title": "SP_bill_4",
+          "caption": "",
+          "width": 2048,
+          "height": 1154
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_42f5513b8816446e9dd4d97ff5d5447c~mv2.jpg",
+          "alt": "SP_bill_3",
+          "title": "SP_bill_3",
+          "caption": "",
+          "width": 2048,
+          "height": 1154
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_9c700c305a904651990053f5dd9c44d8~mv2.jpg",
+          "alt": "SP_bill_2",
+          "title": "SP_bill_2",
+          "caption": "",
+          "width": 2048,
+          "height": 1158
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_aa375eae952b4c22889a0a301c0132b9~mv2.jpg",
+          "alt": "SP_bill_1",
+          "title": "SP_bill_1",
+          "caption": "",
+          "width": 2048,
+          "height": 1154
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_b581bafbac4a4a22ae681e261a544f64~mv2.png",
+          "alt": "social_media_sp_2",
+          "title": "social_media_sp_2",
+          "caption": "",
+          "width": 1080,
+          "height": 1080
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_c82d7b31e7e74264a4a46e63fabca85e~mv2.jpg",
+          "alt": "Social_media_SP",
+          "title": "Social_media_SP",
+          "caption": "",
+          "width": 1080,
+          "height": 1080
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_dbef00c50a4b47b9b0282436b6c9430f~mv2.jpg",
+          "alt": "Mockup_1",
+          "title": "Mockup_1",
+          "caption": "",
+          "width": 5343,
+          "height": 8000
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_9f51d9c18be24c279c4e9545cfff44e8~mv2.jpg",
+          "alt": "Mockup_7",
+          "title": "Mockup_7",
+          "caption": "",
+          "width": 3603,
+          "height": 5398
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_fda72ab3f5254bf0855d43f129ecebdc~mv2.jpg",
+          "alt": "Double_mockup",
+          "title": "Double_mockup",
+          "caption": "",
+          "width": 3000,
+          "height": 2000
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_6cdb471c5bb04a2aaaf066ecc6a40038~mv2.jpg",
+          "alt": "Multiple_mockups",
+          "title": "Multiple_mockups",
+          "caption": "",
+          "width": 6720,
+          "height": 4480
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_c79d1d08689b407d8070966bceac7b8a~mv2.jpg",
+          "alt": "Mockup_6",
+          "title": "Mockup_6",
+          "caption": "",
+          "width": 3000,
+          "height": 2000
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_486b010a4593420ea052467327863d9b~mv2.png",
+          "alt": "Screenshot 2026-05-12 201842",
+          "title": "Screenshot 2026-05-12 201842",
+          "caption": "",
+          "width": 817,
+          "height": 817
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_8b9ee678ad4248429f35bf78d6a41d1e~mv2.jpg",
+          "alt": "Mockup_5",
+          "title": "Mockup_5",
+          "caption": "",
+          "width": 5120,
+          "height": 3584
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_d65c2de6cfa64dbabd233cbb436c66e0~mv2.jpg",
+          "alt": "Mockup_3",
+          "title": "Mockup_3",
+          "caption": "",
+          "width": 4016,
+          "height": 6016
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_f217af31666d4504b8cb0f10155b4e62~mv2.jpg",
+          "alt": "Billboard_11",
+          "title": "Billboard_11",
+          "caption": "",
+          "width": 5500,
+          "height": 3672
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_78c83c5d681a4a2895dbda5365f49909~mv2.jpg",
+          "alt": "Instagram _post_sp2",
+          "title": "Instagram _post_sp2",
+          "caption": "",
+          "width": 4500,
+          "height": 3000
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_fb42b521b8784a9fb484b1c21836511b~mv2.jpg",
+          "alt": "Laptop_Home_mockup",
+          "title": "Laptop_Home_mockup",
+          "caption": "",
+          "width": 4608,
+          "height": 3456
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_1b9be711eb6a46cc94123e3106a600f5~mv2.jpg",
+          "alt": "Laptop_about_mockup",
+          "title": "Laptop_about_mockup",
+          "caption": "",
+          "width": 4608,
+          "height": 3456
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_abdb5684c9b044f5bd4c6972feaad5bc~mv2.jpg",
+          "alt": "Laptop_ss_mockup",
+          "title": "Laptop_ss_mockup",
+          "caption": "",
+          "width": 4608,
+          "height": 3456
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_6685f3c465fd48f9a9596964ebc5d00f~mv2.jpg",
+          "alt": "Laptop_gfmp_mockup",
+          "title": "Laptop_gfmp_mockup",
+          "caption": "",
+          "width": 4608,
+          "height": 3456
+        }
+      ],
+      "media_in_order": [
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_2de1a1f1ce0b41c3a6dfb3776db58bc6~mv2.jpg",
+          "alt": "SP_poster1",
+          "title": "SP_poster1",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_614834234e734000a07bb124f027e291~mv2.jpg",
+          "alt": "SP_poster2",
+          "title": "SP_poster2",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_afda26c06e804c1791181e79cc75f027~mv2.jpg",
+          "alt": "SP_poster3",
+          "title": "SP_poster3",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_67ac1d5a339d46a88cfe90821a4e9dee~mv2.jpg",
+          "alt": "SP_poster4",
+          "title": "SP_poster4",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_57c043c5b88546b990b475197695d8e1~mv2.jpg",
+          "alt": "SP_poster5",
+          "title": "SP_poster5",
+          "caption": "",
+          "width": 1200,
+          "height": 1800
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_bb2bdecdb480498c8945779eb7181926~mv2.jpg",
+          "alt": "SP_bill_5",
+          "title": "SP_bill_5",
+          "caption": "",
+          "width": 2048,
+          "height": 1153
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_bbfcd27858034e00b954d33d79045d3d~mv2.jpg",
+          "alt": "SP_bill_4",
+          "title": "SP_bill_4",
+          "caption": "",
+          "width": 2048,
+          "height": 1154
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_42f5513b8816446e9dd4d97ff5d5447c~mv2.jpg",
+          "alt": "SP_bill_3",
+          "title": "SP_bill_3",
+          "caption": "",
+          "width": 2048,
+          "height": 1154
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_9c700c305a904651990053f5dd9c44d8~mv2.jpg",
+          "alt": "SP_bill_2",
+          "title": "SP_bill_2",
+          "caption": "",
+          "width": 2048,
+          "height": 1158
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_aa375eae952b4c22889a0a301c0132b9~mv2.jpg",
+          "alt": "SP_bill_1",
+          "title": "SP_bill_1",
+          "caption": "",
+          "width": 2048,
+          "height": 1154
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_b581bafbac4a4a22ae681e261a544f64~mv2.png",
+          "alt": "social_media_sp_2",
+          "title": "social_media_sp_2",
+          "caption": "",
+          "width": 1080,
+          "height": 1080
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_c82d7b31e7e74264a4a46e63fabca85e~mv2.jpg",
+          "alt": "Social_media_SP",
+          "title": "Social_media_SP",
+          "caption": "",
+          "width": 1080,
+          "height": 1080
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_dbef00c50a4b47b9b0282436b6c9430f~mv2.jpg",
+          "alt": "Mockup_1",
+          "title": "Mockup_1",
+          "caption": "",
+          "width": 5343,
+          "height": 8000
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_9f51d9c18be24c279c4e9545cfff44e8~mv2.jpg",
+          "alt": "Mockup_7",
+          "title": "Mockup_7",
+          "caption": "",
+          "width": 3603,
+          "height": 5398
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_fda72ab3f5254bf0855d43f129ecebdc~mv2.jpg",
+          "alt": "Double_mockup",
+          "title": "Double_mockup",
+          "caption": "",
+          "width": 3000,
+          "height": 2000
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_6cdb471c5bb04a2aaaf066ecc6a40038~mv2.jpg",
+          "alt": "Multiple_mockups",
+          "title": "Multiple_mockups",
+          "caption": "",
+          "width": 6720,
+          "height": 4480
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_c79d1d08689b407d8070966bceac7b8a~mv2.jpg",
+          "alt": "Mockup_6",
+          "title": "Mockup_6",
+          "caption": "",
+          "width": 3000,
+          "height": 2000
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_486b010a4593420ea052467327863d9b~mv2.png",
+          "alt": "Screenshot 2026-05-12 201842",
+          "title": "Screenshot 2026-05-12 201842",
+          "caption": "",
+          "width": 817,
+          "height": 817
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_8b9ee678ad4248429f35bf78d6a41d1e~mv2.jpg",
+          "alt": "Mockup_5",
+          "title": "Mockup_5",
+          "caption": "",
+          "width": 5120,
+          "height": 3584
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_d65c2de6cfa64dbabd233cbb436c66e0~mv2.jpg",
+          "alt": "Mockup_3",
+          "title": "Mockup_3",
+          "caption": "",
+          "width": 4016,
+          "height": 6016
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_f217af31666d4504b8cb0f10155b4e62~mv2.jpg",
+          "alt": "Billboard_11",
+          "title": "Billboard_11",
+          "caption": "",
+          "width": 5500,
+          "height": 3672
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_78c83c5d681a4a2895dbda5365f49909~mv2.jpg",
+          "alt": "Instagram _post_sp2",
+          "title": "Instagram _post_sp2",
+          "caption": "",
+          "width": 4500,
+          "height": 3000
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_fb42b521b8784a9fb484b1c21836511b~mv2.jpg",
+          "alt": "Laptop_Home_mockup",
+          "title": "Laptop_Home_mockup",
+          "caption": "",
+          "width": 4608,
+          "height": 3456
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_1b9be711eb6a46cc94123e3106a600f5~mv2.jpg",
+          "alt": "Laptop_about_mockup",
+          "title": "Laptop_about_mockup",
+          "caption": "",
+          "width": 4608,
+          "height": 3456
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_abdb5684c9b044f5bd4c6972feaad5bc~mv2.jpg",
+          "alt": "Laptop_ss_mockup",
+          "title": "Laptop_ss_mockup",
+          "caption": "",
+          "width": 4608,
+          "height": 3456
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_6685f3c465fd48f9a9596964ebc5d00f~mv2.jpg",
+          "alt": "Laptop_gfmp_mockup",
+          "title": "Laptop_gfmp_mockup",
+          "caption": "",
+          "width": 4608,
+          "height": 3456
+        }
+      ],
+      "links": [],
+      "videos_detail": [],
+      "videos": []
+    },
+    {
+      "slug": "nike",
+      "collection": "portfolio",
+      "url": "https://www.malachipatton.com/portfolio-collections/portfolio/nike",
+      "page_title": "Nike: Play for the World | Advertising Portfolio",
+      "title": "Nike: Play for the World",
+      "listing_title": "Nike: Play for the World",
+      "cover_image": "https://static.wixstatic.com/media/d267ea_eabe928af7dd49ea8d9798a742aef223~mv2.png",
+      "cover_alt": "Nike: Play for the World",
+      "hero_images": [
+        {
+          "url": "https://static.wixstatic.com/media/d267ea_eabe928af7dd49ea8d9798a742aef223~mv2.png",
+          "alt": "",
+          "width": 864,
+          "height": 864
+        }
+      ],
+      "details": [],
+      "text_blocks": [
+        {
+          "type": "heading",
+          "text": "PROBLEM:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nike has long owned performance, but the challenge was communicating that sport is larger than the individual athlete. Global sporting events like the Olympics celebrate unity, yet most sports marketing still centers personal achievement. The goal was to shift that, showing that when athletes compete, they represent something far greater than themselves."
+        },
+        {
+          "type": "heading",
+          "text": "TARGET AUDIENCE:"
+        },
+        {
+          "type": "paragraph",
+          "text": "The target audience is performance-driven athletes who value both personal excellence and global relevance. This includes high school students and emerging professional athletes who are deeply connected to digital culture and see their sports as a platform for identity and impact. The campaign positions Nike not just as equipment, but as a symbol of global unity through competition."
+        },
+        {
+          "type": "heading",
+          "text": "SOLUTION:"
+        },
+        {
+          "type": "paragraph",
+          "text": "The solution that I have for this problem is by visually integrating the world into the action moment of the performance. I want to connect each athlete’s action directly to the world they represent. Instead of presenting athletes as isolated figures in a dramatic photo, I used selective colors such as the yellow highlight to symbolize energy extending beyond the individual athlete. By highlighting the gear, I also reinforced the product as the vehicle through which athletes compete and connect globally. The result shows that they aren’t just playing for themselves, they are playing for the world."
+        },
+        {
+          "type": "heading",
+          "text": "WHY IT IS IMPORTANT:"
+        },
+        {
+          "type": "paragraph",
+          "text": "When the ball becomes the world, the game changes. The athlete is no longer just competing. They are interacting with something much larger than any single moment or medal. Nike becomes the brand that does not just equip athletes but connects them to the world they play for."
+        },
+        {
+          "type": "heading",
+          "text": "ROLE:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Designer, Copywriter, Strategist"
+        }
+      ],
+      "description_raw": "PROBLEM:\nNike has long owned performance, but the challenge was communicating that sport is larger than the individual athlete. Global sporting events like the Olympics celebrate unity, yet most sports marketing still centers personal achievement. The goal was to shift that, showing that when athletes compete, they represent something far greater than themselves.\n\nTARGET AUDIENCE: \nThe target audience is performance-driven athletes who value both personal excellence and global relevance. This includes high school students and emerging professional athletes who are deeply connected to digital culture and see their sports as a platform for identity and impact. The campaign positions Nike not just as equipment, but as a symbol of global unity through competition.\n\nSOLUTION:\nThe solution that I have for this problem is by visually integrating the world into the action moment of the performance. I want to connect each athlete’s action directly to the world they represent. Instead of presenting athletes as isolated figures in a dramatic photo, I used selective colors such as the yellow highlight to symbolize energy extending beyond the individual athlete. By highlighting the gear, I also reinforced the product as the vehicle through which athletes compete and connect globally. The result shows that they aren’t just playing for themselves, they are playing for the world.\n\nWHY IT IS IMPORTANT:\nWhen the ball becomes the world, the game changes. The athlete is no longer just competing. They are interacting with something much larger than any single moment or medal. Nike becomes the brand that does not just equip athletes but connects them to the world they play for.\n\nROLE:\nDesigner, Copywriter, Strategist",
+      "images": [
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_2bfb58efcb884c2f8e947d757cbe397f~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 598,
+          "height": 1024
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_82f319f5c8c84623b8325463baaacc74~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1200,
+          "height": 1800
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_05f47da7dc1d4b1db8fc09f4ff09d71a~mv2.jpg",
+          "alt": "cr7_pftw",
+          "title": "cr7_pftw",
+          "caption": "",
+          "width": 736,
+          "height": 1104
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_78fb3c087e9d4a628cf18cfb4424ffca~mv2.jpg",
+          "alt": "Serena_PFTW",
+          "title": "Serena_PFTW",
+          "caption": "",
+          "width": 1200,
+          "height": 1755
+        }
+      ],
+      "media_in_order": [
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_2bfb58efcb884c2f8e947d757cbe397f~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 598,
+          "height": 1024
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_82f319f5c8c84623b8325463baaacc74~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1200,
+          "height": 1800
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_05f47da7dc1d4b1db8fc09f4ff09d71a~mv2.jpg",
+          "alt": "cr7_pftw",
+          "title": "cr7_pftw",
+          "caption": "",
+          "width": 736,
+          "height": 1104
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_78fb3c087e9d4a628cf18cfb4424ffca~mv2.jpg",
+          "alt": "Serena_PFTW",
+          "title": "Serena_PFTW",
+          "caption": "",
+          "width": 1200,
+          "height": 1755
+        }
+      ],
+      "links": [],
+      "videos_detail": [],
+      "videos": []
+    },
+    {
+      "slug": "fentanyl-project",
+      "collection": "portfolio",
+      "url": "https://www.malachipatton.com/portfolio-collections/portfolio/fentanyl-project",
+      "page_title": "Fentanyl Project | Advertising Portfolio",
+      "title": "Fentanyl Project",
+      "listing_title": "Fentanyl Project",
+      "cover_image": "https://static.wixstatic.com/media/d267ea_f98a03b9126e49179050abfe1dc90698~mv2.png",
+      "cover_alt": "Fentanyl Project",
+      "hero_images": [
+        {
+          "url": "https://static.wixstatic.com/media/d267ea_f98a03b9126e49179050abfe1dc90698~mv2.png",
+          "alt": "",
+          "width": 1150,
+          "height": 1150
+        }
+      ],
+      "details": [],
+      "text_blocks": [
+        {
+          "type": "heading",
+          "text": "PROBLEM:"
+        },
+        {
+          "type": "paragraph",
+          "text": "According to the NYC Department of Health and Mental Hygiene, provisional data shows that 441 overdose deaths occurred in the first quarter of 2025 alone. Although overall overdose deaths have decreased from peak years, fentanyl remains a central driver of these fatalities. The continued presence of overdose deaths within just a three-month period highlights how immediate and ongoing the risk still is. Fentanyl is particularly dangerous because it is often mixed into other substances without the user’s knowledge. Individuals may believe they are taking a familiar drug or a single pill, with no visible indication that it contains fentanyl, making the risk both hidden and unpredictable."
+        },
+        {
+          "type": "heading",
+          "text": "TARGET AUDIENCE:"
+        },
+        {
+          "type": "paragraph",
+          "text": "The campaign is aimed at adults aged 18–40 in NYC who are most likely to encounter drugs that may be unknowingly contaminated."
+        },
+        {
+          "type": "heading",
+          "text": "WHY I CHOSE THIS:"
+        },
+        {
+          "type": "paragraph",
+          "text": "For this campaign, I selected fentanyl as the central focus because fentanyl continues to be a leading factor in overdose deaths in New York City, even as overall numbers begin to decline. The first quarter 2025 data shows that deaths are still occurring at a steady rate, reinforcing that the crisis is not over. My goal is for this campaign to focus on fentanyl because the danger is not always intentional misuse, but unknowing exposure. The inability to detect fentanyl visually or physically creates a critical need for messaging that communicates how hidden and immediate the risk is."
+        },
+        {
+          "type": "heading",
+          "text": "SOLUTION:"
+        },
+        {
+          "type": "paragraph",
+          "text": "For this campaign I wanted the typography to carry the entire message of this campaign. Rather than relying on graphic image I wanted the words themselves construct the visual. Three posters were created, each addressing a different way people can be unknowingly exposed to fentanyl: through injection, pills, and powder. In each poster, text is shaped into the corresponding form so that the message and the image become the same thing. Key words are emphasized through scale, weight, and placement so the most critical ideas land immediately, while the overall composition reinforces the subject matter. The result is a design that feels direct and intentional, communicating how hidden and immediate the danger is without sensationalizing it."
+        },
+        {
+          "type": "heading",
+          "text": "ROLE:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Designer, Copywriter, and Strategist."
+        }
+      ],
+      "description_raw": "PROBLEM:\nAccording to the NYC Department of Health and Mental Hygiene, provisional data shows that 441 overdose deaths occurred in the first quarter of 2025 alone. Although overall overdose deaths have decreased from peak years, fentanyl remains a central driver of these fatalities. The continued presence of overdose deaths within just a three-month period highlights how immediate and ongoing the risk still is. Fentanyl is particularly dangerous because it is often mixed into other substances without the user’s knowledge. Individuals may believe they are taking a familiar drug or a single pill, with no visible indication that it contains fentanyl, making the risk both hidden and unpredictable.\n\nTARGET AUDIENCE: \nThe campaign is aimed at adults aged 18–40 in NYC who are most likely to encounter drugs that may be unknowingly contaminated.\n\nWHY I CHOSE THIS:\nFor this campaign, I selected fentanyl as the central focus because fentanyl continues to be a leading factor in overdose deaths in New York City, even as overall numbers begin to decline. The first quarter 2025 data shows that deaths are still occurring at a steady rate, reinforcing that the crisis is not over. My goal is for this campaign to focus on fentanyl because the danger is not always intentional misuse, but unknowing exposure. The inability to detect fentanyl visually or physically creates a critical need for messaging that communicates how hidden and immediate the risk is.\n\n\nSOLUTION:\nFor this campaign I wanted the typography to carry the entire message of this campaign. Rather than relying on graphic image I wanted the words themselves construct the visual. Three posters were created, each addressing a different way people can be unknowingly exposed to fentanyl: through injection, pills, and powder. In each poster, text is shaped into the corresponding form so that the message and the image become the same thing. Key words are emphasized through scale, weight, and placement so the most critical ideas land immediately, while the overall composition reinforces the subject matter. The result is a design that feels direct and intentional, communicating how hidden and immediate the danger is without sensationalizing it.\n\nROLE:\nDesigner, Copywriter, and Strategist. ",
+      "images": [
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_c4ea0c3fd72e458d9b7c4dea2f30746c~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_c43875dc7c5b4988926f7ce244368852~mv2.jpg",
+          "alt": "Drugs Project-04",
+          "title": "Drugs Project-04",
+          "caption": "",
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_ba96ed7d83234a90a64d2a87bebb609c~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2700,
+          "height": 3600
+        }
+      ],
+      "media_in_order": [
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_c4ea0c3fd72e458d9b7c4dea2f30746c~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_c43875dc7c5b4988926f7ce244368852~mv2.jpg",
+          "alt": "Drugs Project-04",
+          "title": "Drugs Project-04",
+          "caption": "",
+          "width": 2700,
+          "height": 3600
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_ba96ed7d83234a90a64d2a87bebb609c~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2700,
+          "height": 3600
+        }
+      ],
+      "links": [],
+      "videos_detail": [],
+      "videos": []
+    },
+    {
+      "slug": "the-black-canon-moments-frozen-in-time",
+      "collection": "portfolio",
+      "url": "https://www.malachipatton.com/portfolio-collections/portfolio/the-black-canon-moments-frozen-in-time",
+      "page_title": "The Black Canon: Moments Frozen In Time | Advertising Portfolio",
+      "title": "The Black Canon: Moments Frozen In Time",
+      "listing_title": "The Black Canon: Moments Frozen In Time",
+      "cover_image": "https://static.wixstatic.com/media/d267ea_c685d94138c842a3993f01be8f8d275d~mv2.jpg",
+      "cover_alt": "The Black Canon: Moments Frozen In Time",
+      "hero_images": [
+        {
+          "url": "https://static.wixstatic.com/media/d267ea_c685d94138c842a3993f01be8f8d275d~mv2.jpg",
+          "alt": "",
+          "width": 200,
+          "height": 200
+        }
+      ],
+      "details": [],
+      "text_blocks": [
+        {
+          "type": "heading",
+          "text": "PROBLEM:"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Black Canon preserves Black art, film, and history they have an archive with real cultural weight and almost no public awareness. No visibility means no donors. The task was making people care about something they didn't know existed, without the work feeling like a history lesson."
+        },
+        {
+          "type": "heading",
+          "text": "SOLUTION:"
+        },
+        {
+          "type": "paragraph",
+          "text": "We positioned the collection as a source of originality and cultural knowledge rather than a record of the past. The research looked at how institutions like the Getty Foundation and the Schomburg Center treat archives as living sources of artistic inspiration and found that as AI-generated content becomes more common, authentic cultural history becomes more valuable, not less."
+        },
+        {
+          "type": "paragraph",
+          "text": "That thinking shaped a two-film campaign. The first sits inside the archive itself such as records, posters, photographs, the objects holding the history. The second brings that history into the present, placing young Black New Yorkers alongside the icons who came before them. Together they argue that the archive isn't finished; it's still being inherited."
+        },
+        {
+          "type": "paragraph",
+          "text": "Both films were selected by the client and produced."
+        },
+        {
+          "type": "heading",
+          "text": "MY ROLE:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Copywriter. I helped conduct research, wrote scripts, and storyboards; supported production on set."
+        },
+        {
+          "type": "heading",
+          "text": "TEAM:"
+        },
+        {
+          "type": "heading",
+          "text": "Account Managers:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Sydney Spotts, Merina Begum"
+        },
+        {
+          "type": "heading",
+          "text": "ART DIRECTORS:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Cing Dim, Nicole Rosas, Amy Le"
+        },
+        {
+          "type": "heading",
+          "text": "COPYWRITERS:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Chelsea Edwards, Malachi Patton, Ilyssa Pitzer"
+        },
+        {
+          "type": "heading",
+          "text": "PRODUCTION:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Maya Dubose, Marilyn Gayosso, Ethan Hutchins"
+        },
+        {
+          "type": "heading",
+          "text": "PROJECT MANAGERS:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Mehmet Vardal, Nicholas Fernandez"
+        },
+        {
+          "type": "heading",
+          "text": "STRATEGY:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Gregery Clemons Jr, Yukta Kulkarni"
+        }
+      ],
+      "description_raw": "PROBLEM:\nThe Black Canon preserves Black art, film, and history they have an archive with real cultural weight and almost no public awareness. No visibility means no donors. The task was making people care about something they didn't know existed, without the work feeling like a history lesson. \n\n\nSOLUTION:\nWe positioned the collection as a source of originality and cultural knowledge rather than a record of the past. The research looked at how institutions like the Getty Foundation and the Schomburg Center treat archives as living sources of artistic inspiration and found that as AI-generated content becomes more common, authentic cultural history becomes more valuable, not less.\n\nThat thinking shaped a two-film campaign. The first sits inside the archive itself such as records, posters, photographs, the objects holding the history. The second brings that history into the present, placing young Black New Yorkers alongside the icons who came before them. Together they argue that the archive isn't finished; it's still being inherited. \n\nBoth films were selected by the client and produced.\n\nMY ROLE:\nCopywriter. I helped conduct research, wrote scripts, and storyboards; supported production on set.\n\nTEAM:\nAccount Managers:\nSydney Spotts, Merina Begum \n\nART DIRECTORS:  \nCing Dim, Nicole Rosas, Amy Le\n\nCOPYWRITERS:  \nChelsea Edwards, Malachi Patton, Ilyssa Pitzer\n\nPRODUCTION:  \nMaya Dubose, Marilyn Gayosso, Ethan Hutchins\n\nPROJECT MANAGERS:  \nMehmet Vardal, Nicholas Fernandez\n\nSTRATEGY: \nGregery Clemons Jr, Yukta Kulkarni ",
+      "images": [],
+      "media_in_order": [
+        {
+          "kind": "video",
+          "video_id": "d267ea_45508fb92e2a49019659c48bf576f9e0",
+          "title": "",
+          "caption": "",
+          "poster": "https://static.wixstatic.com/media/d267ea_45508fb92e2a49019659c48bf576f9e0f000.jpg",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "kind": "video",
+          "video_id": "d267ea_68ccff3bc3ee4836a38fafb19014ca24",
+          "title": "",
+          "caption": "",
+          "poster": "https://static.wixstatic.com/media/d267ea_68ccff3bc3ee4836a38fafb19014ca24f000.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "links": [],
+      "videos_detail": [
+        {
+          "kind": "video",
+          "video_id": "d267ea_45508fb92e2a49019659c48bf576f9e0",
+          "title": "",
+          "caption": "",
+          "poster": "https://static.wixstatic.com/media/d267ea_45508fb92e2a49019659c48bf576f9e0f000.jpg",
+          "width": 2560,
+          "height": 1440,
+          "url": "https://video.wixstatic.com/video/d267ea_45508fb92e2a49019659c48bf576f9e0/1080p/mp4/file.mp4",
+          "available_qualities": {
+            "1080p": "https://video.wixstatic.com/video/d267ea_45508fb92e2a49019659c48bf576f9e0/1080p/mp4/file.mp4",
+            "720p": "https://video.wixstatic.com/video/d267ea_45508fb92e2a49019659c48bf576f9e0/720p/mp4/file.mp4",
+            "480p": "https://video.wixstatic.com/video/d267ea_45508fb92e2a49019659c48bf576f9e0/480p/mp4/file.mp4"
+          }
+        },
+        {
+          "kind": "video",
+          "video_id": "d267ea_68ccff3bc3ee4836a38fafb19014ca24",
+          "title": "",
+          "caption": "",
+          "poster": "https://static.wixstatic.com/media/d267ea_68ccff3bc3ee4836a38fafb19014ca24f000.jpg",
+          "width": 1920,
+          "height": 1080,
+          "url": "https://video.wixstatic.com/video/d267ea_68ccff3bc3ee4836a38fafb19014ca24/1080p/mp4/file.mp4",
+          "available_qualities": {
+            "1080p": "https://video.wixstatic.com/video/d267ea_68ccff3bc3ee4836a38fafb19014ca24/1080p/mp4/file.mp4",
+            "720p": "https://video.wixstatic.com/video/d267ea_68ccff3bc3ee4836a38fafb19014ca24/720p/mp4/file.mp4",
+            "480p": "https://video.wixstatic.com/video/d267ea_68ccff3bc3ee4836a38fafb19014ca24/480p/mp4/file.mp4"
+          }
+        }
+      ],
+      "videos": [
+        "https://video.wixstatic.com/video/d267ea_45508fb92e2a49019659c48bf576f9e0/1080p/mp4/file.mp4",
+        "https://video.wixstatic.com/video/d267ea_68ccff3bc3ee4836a38fafb19014ca24/1080p/mp4/file.mp4"
+      ]
+    },
+    {
+      "slug": "citytechlink",
+      "collection": "ai-design-hackathon",
+      "url": "https://www.malachipatton.com/portfolio-collections/ai-design-hackathon/citytechlink",
+      "page_title": "CityTechLink | Advertising Portfolio",
+      "title": "CityTechLink",
+      "listing_title": "CityTechLink",
+      "cover_image": "https://static.wixstatic.com/media/d267ea_d67335b3057b4521b91cf6bd6e5d39d7~mv2.png",
+      "cover_alt": "CityTechLink",
+      "hero_images": [
+        {
+          "url": "https://static.wixstatic.com/media/d267ea_d67335b3057b4521b91cf6bd6e5d39d7~mv2.png",
+          "alt": "",
+          "width": 324,
+          "height": 612
+        }
+      ],
+      "details": [
+        {
+          "label": "Project type",
+          "value": "AI Design"
+        }
+      ],
+      "text_blocks": [
+        {
+          "type": "heading",
+          "text": "OVERVIEW:"
+        },
+        {
+          "type": "paragraph",
+          "text": "City Tech students spend hours a week on the train with nothing to do. CityTechLink turns that time into study time — AI-generated learning sessions, real-time peer matching, and a Commute Hub that connects students traveling the same route."
+        },
+        {
+          "type": "heading",
+          "text": "THE PROBLEM:"
+        },
+        {
+          "type": "paragraph",
+          "text": "City Tech students are commuters. The average student spends 47 minutes traveling to campus in one direction , adding up to more than 500 hours of unstructured, unproductive transit time every academic year. Despite sharing the same subway cars and the same destination, students arrive on campus feeling isolated, drained, and disconnected from their academic community."
+        },
+        {
+          "type": "paragraph",
+          "text": "After speaking with classmates, three consistent pain points emerged. First, commute time is wasted time and there is no structure or intentional design around how students spend those hours. Second, students experience a deep sense of isolation during their commute, riding alone even when surrounded by peers heading to the same place. Third, there is no shared City Tech identity that extends beyond the campus walls. Community stops at the front door."
+        },
+        {
+          "type": "heading",
+          "text": "OUR THINKING:"
+        },
+        {
+          "type": "paragraph",
+          "text": "The core insight driving our design was simple: the commute already happens. We were not asking students to change their routine or add something new to their day. We were asking a different question entirely. The question was what if we reimagined what that time actually felt like?"
+        },
+        {
+          "type": "paragraph",
+          "text": "We started talking to our classmates and quickly realized that the frustration was universal. Everyone felt it. The long ride, the isolation, the sense that an hour of your day just disappeared. That shared experience became the foundation of our design."
+        },
+        {
+          "type": "paragraph",
+          "text": "We also knew that any solution requiring students to approach strangers or interact publicly would never work. People are tired in the morning. They have headphones in. The last thing anyone wants is to be put on the spot. So from the very beginning, we committed to building something that felt low pressure, optional, and completely in the student's control. The experience had to come to them, not the other way around. That thinking led us to a two-track approach. One digital, one physical. Two entry points into the same connected experience."
+        },
+        {
+          "type": "heading",
+          "text": "THE SOLUTION:"
+        },
+        {
+          "type": "paragraph",
+          "text": "CityTechLink is a two-part system designed to transform dead transit time into something productive, social, and genuinely worth showing up for."
+        },
+        {
+          "type": "heading",
+          "text": "Track 1 — The App:"
+        },
+        {
+          "type": "paragraph",
+          "text": "The CityTechLink mobile app uses AI to match students commuting on the same subway line in real time, creating shared game lobbies and study sessions without requiring any in-person interaction. The heart of the app is a feature we called Smart Study Sessions. Instead of generic flashcards or trivia, the AI reads a student's actual syllabus and generates a personalized quiz built around their most urgent upcoming exam or deadline. Every match is also intentional. Students are paired by major, current courses, and commute line, so the connections feel relevant rather than random."
+        },
+        {
+          "type": "paragraph",
+          "text": "Beyond studying, students can jump into optional social gaming modes including head-to-head quizzes, collaborative puzzles, and group trivia. Everything is silent by default. Voice and chat only unlock if the student chooses to turn them on. The whole experience is built around one idea which is that you engage on your own terms, or not at all."
+        },
+        {
+          "type": "heading",
+          "text": "Track 2 — The Commute Hub:"
+        },
+        {
+          "type": "paragraph",
+          "text": "The CityTechLink Commute Hub is a physical digital display installation concept designed for Jay Street–MetroTech station. When a student walks onto that platform, the screen shows them how many City Tech students are currently in transit, today's leaderboard from the in-app challenges, and a prompt to join an active challenge before their train arrives. A QR code on the display drives new users to the app every single day without any extra effort. The physical installation and the digital app are designed to feed each other. The Hub builds awareness and campus identity in the real world, while the app keeps the experience alive throughout the ride."
+        },
+        {
+          "type": "paragraph",
+          "text": "The platform is powered by four AI components. A Syllabus LLM that reads course materials and generates personalized study content. A matching algorithm that pairs students by route and academic overlap. An AI video system that powers the onboarding experience. And an adaptive display engine that makes the Hub screen responsive to live student activity in real time."
+        },
+        {
+          "type": "heading",
+          "text": "THE OUTCOME:"
+        },
+        {
+          "type": "paragraph",
+          "text": "CityTechLink was developed in under 24 hours as part of a two-day AI Design Hackathon hosted by Designpreneurs, alongside COMD at NYC College of Technology. The project was awarded 3rd place out of a competitive field of student teams."
+        },
+        {
+          "type": "heading",
+          "text": "DELIVERABLES:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Live clickable prototype, Product Requirements Document, AI-generated pitch video, two-track design presentation"
+        },
+        {
+          "type": "heading",
+          "text": "TOOLS USED:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Claude, ChatGPT, Gemini, Lovable, Luma AI, Flora, Gamma"
+        },
+        {
+          "type": "heading",
+          "text": "TEAM:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Malachi Patton, Valeria Lee, Vicky Dominguez"
+        }
+      ],
+      "description_raw": "OVERVIEW: \nCity Tech students spend hours a week on the train with nothing to do. CityTechLink turns that time into study time — AI-generated learning sessions, real-time peer matching, and a Commute Hub that connects students traveling the same route.\n\nTHE PROBLEM:\nCity Tech students are commuters. The average student spends 47 minutes traveling to campus in one direction , adding up to more than 500 hours of unstructured, unproductive transit time every academic year. Despite sharing the same subway cars and the same destination, students arrive on campus feeling isolated, drained, and disconnected from their academic community.\n\nAfter speaking with classmates, three consistent pain points emerged. First, commute time is wasted time and there is no structure or intentional design around how students spend those hours. Second, students experience a deep sense of isolation during their commute, riding alone even when surrounded by peers heading to the same place. Third, there is no shared City Tech identity that extends beyond the campus walls. Community stops at the front door.\n\nOUR THINKING:\nThe core insight driving our design was simple: the commute already happens. We were not asking students to change their routine or add something new to their day. We were asking a different question entirely. The question was what if we reimagined what that time actually felt like?\nWe started talking to our classmates and quickly realized that the frustration was universal. Everyone felt it. The long ride, the isolation, the sense that an hour of your day just disappeared. That shared experience became the foundation of our design.\nWe also knew that any solution requiring students to approach strangers or interact publicly would never work. People are tired in the morning. They have headphones in. The last thing anyone wants is to be put on the spot. So from the very beginning, we committed to building something that felt low pressure, optional, and completely in the student's control. The experience had to come to them, not the other way around. That thinking led us to a two-track approach. One digital, one physical. Two entry points into the same connected experience. \n\nTHE SOLUTION:\nCityTechLink is a two-part system designed to transform dead transit time into something productive, social, and genuinely worth showing up for.\n\nTrack 1 — The App:\nThe CityTechLink mobile app uses AI to match students commuting on the same subway line in real time, creating shared game lobbies and study sessions without requiring any in-person interaction. The heart of the app is a feature we called Smart Study Sessions. Instead of generic flashcards or trivia, the AI reads a student's actual syllabus and generates a personalized quiz built around their most urgent upcoming exam or deadline. Every match is also intentional. Students are paired by major, current courses, and commute line, so the connections feel relevant rather than random.\nBeyond studying, students can jump into optional social gaming modes including head-to-head quizzes, collaborative puzzles, and group trivia. Everything is silent by default. Voice and chat only unlock if the student chooses to turn them on. The whole experience is built around one idea which is that you engage on your own terms, or not at all.\n\nTrack 2 — The Commute Hub:\nThe CityTechLink Commute Hub is a physical digital display installation concept designed for Jay Street–MetroTech station. When a student walks onto that platform, the screen shows them how many City Tech students are currently in transit, today's leaderboard from the in-app challenges, and a prompt to join an active challenge before their train arrives. A QR code on the display drives new users to the app every single day without any extra effort. The physical installation and the digital app are designed to feed each other. The Hub builds awareness and campus identity in the real world, while the app keeps the experience alive throughout the ride.\nThe platform is powered by four AI components. A Syllabus LLM that reads course materials and generates personalized study content. A matching algorithm that pairs students by route and academic overlap. An AI video system that powers the onboarding experience. And an adaptive display engine that makes the Hub screen responsive to live student activity in real time.\n\nTHE OUTCOME:\nCityTechLink was developed in under 24 hours as part of a two-day AI Design Hackathon hosted by Designpreneurs, alongside COMD at NYC College of Technology. The project was awarded 3rd place out of a competitive field of student teams.\n\nDELIVERABLES: \nLive clickable prototype, Product Requirements Document, AI-generated pitch video, two-track design presentation\n\nTOOLS USED: \nClaude, ChatGPT, Gemini, Lovable, Luma AI, Flora, Gamma\n\nTEAM:\nMalachi Patton, Valeria Lee, Vicky Dominguez",
+      "images": [
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_83c15256bd7141cd88027385d46e6f6f~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1235,
+          "height": 775
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_0f1b1b9af55a43119108416c15509772~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1223,
+          "height": 776
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_96698ddf49644f4bbe455a536fd97836~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 911,
+          "height": 516
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_7c28b886109247a3b620c009106d46fb~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1658,
+          "height": 1111
+        }
+      ],
+      "media_in_order": [
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_83c15256bd7141cd88027385d46e6f6f~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1235,
+          "height": 775
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_0f1b1b9af55a43119108416c15509772~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1223,
+          "height": 776
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_96698ddf49644f4bbe455a536fd97836~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 911,
+          "height": 516
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_7c28b886109247a3b620c009106d46fb~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1658,
+          "height": 1111
+        },
+        {
+          "kind": "video",
+          "video_id": "d267ea_f024f26437e34565890a5f5aeb79d9bf",
+          "title": "Video",
+          "caption": "",
+          "poster": "https://static.wixstatic.com/media/d267ea_f024f26437e34565890a5f5aeb79d9bff000.jpg",
+          "width": 1540,
+          "height": 846
+        }
+      ],
+      "links": [],
+      "videos_detail": [
+        {
+          "kind": "video",
+          "video_id": "d267ea_f024f26437e34565890a5f5aeb79d9bf",
+          "title": "Video",
+          "caption": "",
+          "poster": "https://static.wixstatic.com/media/d267ea_f024f26437e34565890a5f5aeb79d9bff000.jpg",
+          "width": 1540,
+          "height": 846,
+          "url": "https://video.wixstatic.com/video/d267ea_f024f26437e34565890a5f5aeb79d9bf/720p/mp4/file.mp4",
+          "available_qualities": {
+            "720p": "https://video.wixstatic.com/video/d267ea_f024f26437e34565890a5f5aeb79d9bf/720p/mp4/file.mp4",
+            "480p": "https://video.wixstatic.com/video/d267ea_f024f26437e34565890a5f5aeb79d9bf/480p/mp4/file.mp4"
+          }
+        }
+      ],
+      "videos": [
+        "https://video.wixstatic.com/video/d267ea_f024f26437e34565890a5f5aeb79d9bf/720p/mp4/file.mp4"
+      ]
+    },
+    {
+      "slug": "photography",
+      "collection": "photography",
+      "url": "https://www.malachipatton.com/portfolio-collections/photography/photography",
+      "page_title": "Photography | Advertising Portfolio",
+      "title": "Photography",
+      "listing_title": "Photography",
+      "cover_image": "https://static.wixstatic.com/media/nsplsh_4956614b6b73455a6d5a41~mv2_d_1638_2048_s_2.jpg",
+      "cover_alt": "Photography",
+      "hero_images": [
+        {
+          "url": "https://static.wixstatic.com/media/nsplsh_4956614b6b73455a6d5a41~mv2_d_1638_2048_s_2.jpg",
+          "alt": "",
+          "width": 1638,
+          "height": 2048
+        }
+      ],
+      "details": [],
+      "text_blocks": [],
+      "description_raw": "​",
+      "images": [
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_99816a0919b34539b2422e15a53d0975~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_c800859146eb4e2d8438a0074c0153c6~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_42fb264824bd4643a6566de5848f6822~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_d2542066b60040079b73725d2a6768b4~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 240,
+          "height": 320
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_a6e945b9d3f747db9f68c3c650bce574~mv2.jpg",
+          "alt": "think different ",
+          "title": "think different ",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_9c60cab30a21404b8a56c820edbac817~mv2.jpg",
+          "alt": "sunset",
+          "title": "sunset",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_45b6dc7ebb4041fb9a52cde07f10a8a5~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_5a6acc7d2f094b21b2f3a88c96afc96a~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_3cb441e16f42430a861e61896382dfe4~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_856ab4d8f8c2417bbaf5275c611d18ca~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_e12bf04d0b114dce952da3b506f152a4~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 800,
+          "height": 1200
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_1f58b1b4ebd04269bad20ab5b238ba09~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1200,
+          "height": 1149
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_81f4a6fb8ccb45e0975731cd9e19467d~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_b8eb3393c19743ea885302babecbebf6~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 300,
+          "height": 400
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_704de59845f04d109fd830d355149803~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_8f4d6ce8d3e142339115d991698f58b5~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_dda34d7d08454879bd479da03bd6aa36~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_8d02ee66fa9a4c2a913b82102d42ba32~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_e20ac08d0eb2480696cdb093b9e279bc~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_57957d46f43d4bd498b06142e7ab1fe9~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_491a2cc592d342238c0391a0a3919c91~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_6ba949a8e88e48eabefb0ffb013ee43e~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_d2e5a440e48642f784e17b7e65654b7a~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_4ede1671e40143d984b88413016a50dc~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_2f48304a97494cad8d41b188044b9406~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_fc45974fba08456c8412e20c796e23c4~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_080a007500a4493c845ab29e48649fa8~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 800,
+          "height": 1200
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_4180a0e715ff464ab8572ed31ae8d0e0~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_ae845c52e9364afb9c5c1794dbae020b~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_2c7d5ea9b1fb4a44bd2ada842c690d48~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1196,
+          "height": 1200
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_2658f5014f2f4a79a52da38afb75a1c9~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_2fc341cc23584d089d8f919665f4ff85~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_989db7b977dd420196b93fe470b988b6~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_2b3402ff83a5439e87ee393406d99abf~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_5fe31bb4b96d40fdb3287b6ed4537fd5~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_ddf119cda5944c399a430bc3f6ffa85c~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_92f1dcce34664949b094922c174911b2~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_7752f69a36464b9b92ab6a1e5f5f866c~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 800,
+          "height": 1200
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_1edf58bc1cfd4542bddb24bf5fe2d863~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_2f4f1c9b363f4447be09d36c5f20f711~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_dd4a212b925142e0ab7ea7ea7cdaab7d~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_5bc51f1207ef4f8e80eb68fdf7b110e5~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1390
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_1cbe32294f6b44ceaae18d58d1402cd4~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_409a34d0916c4b2ea79f84bf01227247~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_a854624cb19541c3a286b9e786b44870~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_4ecc86131a844d73a0a522aee0e62ae9~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_7dccef1c2f88418dbfbfb7cc7bdec693~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_525c738bd0ac445f8492f6a8fe0f7f6e~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        }
+      ],
+      "media_in_order": [
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_99816a0919b34539b2422e15a53d0975~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_c800859146eb4e2d8438a0074c0153c6~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_42fb264824bd4643a6566de5848f6822~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_d2542066b60040079b73725d2a6768b4~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 240,
+          "height": 320
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_a6e945b9d3f747db9f68c3c650bce574~mv2.jpg",
+          "alt": "think different ",
+          "title": "think different ",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_9c60cab30a21404b8a56c820edbac817~mv2.jpg",
+          "alt": "sunset",
+          "title": "sunset",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_45b6dc7ebb4041fb9a52cde07f10a8a5~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_5a6acc7d2f094b21b2f3a88c96afc96a~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_3cb441e16f42430a861e61896382dfe4~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_856ab4d8f8c2417bbaf5275c611d18ca~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_e12bf04d0b114dce952da3b506f152a4~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 800,
+          "height": 1200
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_1f58b1b4ebd04269bad20ab5b238ba09~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1200,
+          "height": 1149
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_81f4a6fb8ccb45e0975731cd9e19467d~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_b8eb3393c19743ea885302babecbebf6~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 300,
+          "height": 400
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_704de59845f04d109fd830d355149803~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_8f4d6ce8d3e142339115d991698f58b5~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_dda34d7d08454879bd479da03bd6aa36~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_8d02ee66fa9a4c2a913b82102d42ba32~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_e20ac08d0eb2480696cdb093b9e279bc~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_57957d46f43d4bd498b06142e7ab1fe9~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_491a2cc592d342238c0391a0a3919c91~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_6ba949a8e88e48eabefb0ffb013ee43e~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_d2e5a440e48642f784e17b7e65654b7a~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1536,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_4ede1671e40143d984b88413016a50dc~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_2f48304a97494cad8d41b188044b9406~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_fc45974fba08456c8412e20c796e23c4~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_080a007500a4493c845ab29e48649fa8~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 800,
+          "height": 1200
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_4180a0e715ff464ab8572ed31ae8d0e0~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_ae845c52e9364afb9c5c1794dbae020b~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_2c7d5ea9b1fb4a44bd2ada842c690d48~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1196,
+          "height": 1200
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_2658f5014f2f4a79a52da38afb75a1c9~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_2fc341cc23584d089d8f919665f4ff85~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_989db7b977dd420196b93fe470b988b6~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_2b3402ff83a5439e87ee393406d99abf~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_5fe31bb4b96d40fdb3287b6ed4537fd5~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_ddf119cda5944c399a430bc3f6ffa85c~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_92f1dcce34664949b094922c174911b2~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_7752f69a36464b9b92ab6a1e5f5f866c~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 800,
+          "height": 1200
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_1edf58bc1cfd4542bddb24bf5fe2d863~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_2f4f1c9b363f4447be09d36c5f20f711~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_dd4a212b925142e0ab7ea7ea7cdaab7d~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1365,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_5bc51f1207ef4f8e80eb68fdf7b110e5~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1390
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_1cbe32294f6b44ceaae18d58d1402cd4~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_409a34d0916c4b2ea79f84bf01227247~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_a854624cb19541c3a286b9e786b44870~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_4ecc86131a844d73a0a522aee0e62ae9~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_7dccef1c2f88418dbfbfb7cc7bdec693~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_525c738bd0ac445f8492f6a8fe0f7f6e~mv2.jpg",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1153,
+          "height": 2048
+        }
+      ],
+      "links": [],
+      "videos_detail": [],
+      "videos": []
+    },
+    {
+      "slug": "tallied",
+      "collection": "figma-challenge",
+      "url": "https://www.malachipatton.com/portfolio-collections/figma-challenge/tallied",
+      "page_title": "TALLIED | Advertising Portfolio",
+      "title": "TALLIED",
+      "listing_title": "TALLIED",
+      "cover_image": "https://static.wixstatic.com/media/d267ea_f9c3eacead0541d6b837c1287607895b~mv2.png",
+      "cover_alt": "TALLIED",
+      "hero_images": [
+        {
+          "url": "https://static.wixstatic.com/media/d267ea_f9c3eacead0541d6b837c1287607895b~mv2.png",
+          "alt": "",
+          "width": 768,
+          "height": 768
+        }
+      ],
+      "details": [
+        {
+          "label": "Figma Link",
+          "value": "Presentation Link"
+        }
+      ],
+      "text_blocks": [
+        {
+          "type": "heading",
+          "text": "TALLIED:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Tell the city. Get an answer."
+        },
+        {
+          "type": "paragraph",
+          "text": "A civic reporting service for the 2.5 million New Yorkers who can't reach their city online which is built around the corner shops they already walk into."
+        },
+        {
+          "type": "paragraph",
+          "text": "Civic by Design 2026 · AIGA New York × Designpreneurs · NYC Government Hackathon"
+        },
+        {
+          "type": "paragraph",
+          "text": "Two days · Team of four · Winner, Audience Award"
+        },
+        {
+          "type": "heading",
+          "text": "THE BRIEF:"
+        },
+        {
+          "type": "paragraph",
+          "text": "The NYC Office of Technology and Innovation asked a single question: how might we make it easier for New Yorkers and city government to interact with each other? We chose potholes as the proof case and New Yorkers without digital access as the audience."
+        },
+        {
+          "type": "heading",
+          "text": "THE PROBLEM:"
+        },
+        {
+          "type": "paragraph",
+          "text": "2.5 million New Yorkers can't fully reach the city online. They can't use the apps, the websites assume a device and a data plan, and the people most affected by a broken street are the least equipped to report it. But the deeper failure isn't reporting, it's silence. When a report does get filed, nobody tells you what happened to it. No outcome, no explanation, nothing. A report with no answer teaches you not to report again. That's the mechanism that quietly shrinks the city's picture of its own streets."
+        },
+        {
+          "type": "heading",
+          "text": "THE INSIGHT:"
+        },
+        {
+          "type": "paragraph",
+          "text": "The city already has a trusted network it isn't using."
+        },
+        {
+          "type": "paragraph",
+          "text": "13,000 bodegas, laundromats and barbershops. Open late. In every language the block speaks. And trusted precisely because they are not the government which matters enormously for an audience that includes people who avoid city offices on purpose. This isn't hypothetical. New York has already paid corner shops to act as civic infrastructure — $500 per shop, through a Department of Health program. We weren't inventing a relationship. We were extending one that already works."
+        },
+        {
+          "type": "heading",
+          "text": "HOW IT WORKS:"
+        },
+        {
+          "type": "paragraph",
+          "text": "1 · The neighbor speaks. You fill in a paper slip at the counter — where it is, what it is. You feed it into a small scanner and tear off a numbered stub. No app. No name. No ID. The person behind the counter is the accessibility feature: they read the slip aloud, help fill it in, and speak the language."
+        },
+        {
+          "type": "paragraph",
+          "text": "2 · The city answers. The report enters 311 and routes to DOT exactly as the city already operates. No new agency, no new database. The scanner is the only object in the entire system that doesn't already exist."
+        },
+        {
+          "type": "paragraph",
+          "text": "3 · The block sees. When the repair happens, the crew sprays a temporary stencil at the spot reading \"Fixed by a neighbor.\" Your stub number appears on a screen in the shop window. The whole street learns the city listened and its not just the person who filed it."
+        },
+        {
+          "type": "heading",
+          "text": "THE HARDEST PART TO DESIGN:"
+        },
+        {
+          "type": "paragraph",
+          "text": "The window doesn't only say Fixed. It says Heard · Checked · Fixed · Bigger job."
+        },
+        {
+          "type": "paragraph",
+          "text": "Most civic trackers only report success, and that's precisely why nobody believes them. A board that only ever says Fixed is a board people learn to ignore. Designing the states that admit a non-outcome is what makes the good outcome credible and it's the decision I'd defend hardest in the whole project."
+        },
+        {
+          "type": "heading",
+          "text": "THE IDENTITY:"
+        },
+        {
+          "type": "paragraph",
+          "text": "TALLIED is past tense on purpose. It doesn't promise a repair, which the city can't guarantee. It promises you've been counted, which it can. The mark is a tally — four strokes for what was said, and a fifth that crosses them off when it's answered. It carries three states: Said, Heard, Answered."
+        },
+        {
+          "type": "paragraph",
+          "text": "Color — five, each a physical thing on the street:"
+        },
+        {
+          "type": "paragraph",
+          "text": "City blue #1B44E8 the city · Signal orange #F5821F the work · Street yellow #FFD60A the markings · Asphalt navy #0B2149 the road · Slip cream #F4F1EA the paper"
+        },
+        {
+          "type": "paragraph",
+          "text": "Orange is work-zone orange — a cone, a vest, a repair in progress. Yellow is the permanent paint already on the road."
+        },
+        {
+          "type": "paragraph",
+          "text": "Type: Archivo Black for the street, the signs, the stencil. Public Sans for everything read up close, in the hand. Grit outside, clarity in the hand."
+        },
+        {
+          "type": "heading",
+          "text": "THE CAMPAIGN:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Six posters in English, Spanish, Bengali, Chinese, Russian and Arabic and it's designed in each script rather than translated at the end, with the Arabic laid out right to left. Each placement runs the language that block actually speaks: Parkchester in Bengali, Brighton Beach in Russian, Sunset Park in Chinese, Fordham Road in Spanish, Victory Boulevard in Arabic. The media plan and the language plan are the same decision. Plus the window decal, a billboard, the slip and stub, the shop-window screens, and the street stencil."
+        },
+        {
+          "type": "heading",
+          "text": "MY ROLE:"
+        },
+        {
+          "type": "paragraph",
+          "text": "I co-designed the brand and campaign, and specifically:"
+        },
+        {
+          "type": "paragraph",
+          "text": "- The window decal — the piece that has to be recognizable from across a sidewalk, in a shop window already crowded with lottery, ATM and EBT signage. Designed as one system with the posters so the mark reads the same on every surface."
+        },
+        {
+          "type": "paragraph",
+          "text": "- The color system — including the argument for work-zone orange over the original yellow, and the five-color, five-material framework."
+        },
+        {
+          "type": "paragraph",
+          "text": "- Came up with the name TALLIED"
+        },
+        {
+          "type": "paragraph",
+          "text": "- Designed Final Presentation"
+        },
+        {
+          "type": "heading",
+          "text": "THE TEAM:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Nour Mohsen — concept and system design"
+        },
+        {
+          "type": "paragraph",
+          "text": "Aarohi Lal — brand and campaign, posters"
+        },
+        {
+          "type": "paragraph",
+          "text": "Isik Erturk — logo and slips"
+        },
+        {
+          "type": "paragraph",
+          "text": "Malachi Patton — brand and campaign, window decal, copy, presentation"
+        },
+        {
+          "type": "heading",
+          "text": "OUTCOME:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Audience Award, voted by an audience of roughly 140 attendees — none of them competing designers. For a service built for New Yorkers who can't get their own city to answer them, being the project a general audience chose is the version of winning that fits the brief."
+        }
+      ],
+      "description_raw": "TALLIED: \n\nTell the city. Get an answer.\n\nA civic reporting service for the 2.5 million New Yorkers who can't reach their city online which is built around the corner shops they already walk into.\n\nCivic by Design 2026 · AIGA New York × Designpreneurs · NYC Government Hackathon\nTwo days · Team of four · Winner, Audience Award\n\nTHE BRIEF:\nThe NYC Office of Technology and Innovation asked a single question: how might we make it easier for New Yorkers and city government to interact with each other? We chose potholes as the proof case and New Yorkers without digital access as the audience.\n\nTHE PROBLEM:\n2.5 million New Yorkers can't fully reach the city online. They can't use the apps, the websites assume a device and a data plan, and the people most affected by a broken street are the least equipped to report it. But the deeper failure isn't reporting, it's silence. When a report does get filed, nobody tells you what happened to it. No outcome, no explanation, nothing. A report with no answer teaches you not to report again. That's the mechanism that quietly shrinks the city's picture of its own streets.\n\nTHE INSIGHT:\nThe city already has a trusted network it isn't using.\n13,000 bodegas, laundromats and barbershops. Open late. In every language the block speaks. And trusted precisely because they are not the government which matters enormously for an audience that includes people who avoid city offices on purpose. This isn't hypothetical. New York has already paid corner shops to act as civic infrastructure — $500 per shop, through a Department of Health program. We weren't inventing a relationship. We were extending one that already works.\n\nHOW IT WORKS:\n1 · The neighbor speaks. You fill in a paper slip at the counter — where it is, what it is. You feed it into a small scanner and tear off a numbered stub. No app. No name. No ID. The person behind the counter is the accessibility feature: they read the slip aloud, help fill it in, and speak the language.\n\n2 · The city answers. The report enters 311 and routes to DOT exactly as the city already operates. No new agency, no new database. The scanner is the only object in the entire system that doesn't already exist.\n\n3 · The block sees. When the repair happens, the crew sprays a temporary stencil at the spot reading \"Fixed by a neighbor.\" Your stub number appears on a screen in the shop window. The whole street learns the city listened and its not just the person who filed it.\n\nTHE HARDEST PART TO DESIGN:\nThe window doesn't only say Fixed. It says Heard · Checked · Fixed · Bigger job.\nMost civic trackers only report success, and that's precisely why nobody believes them. A board that only ever says Fixed is a board people learn to ignore. Designing the states that admit a non-outcome is what makes the good outcome credible and it's the decision I'd defend hardest in the whole project.\n\nTHE IDENTITY:\nTALLIED is past tense on purpose. It doesn't promise a repair, which the city can't guarantee. It promises you've been counted, which it can. The mark is a tally — four strokes for what was said, and a fifth that crosses them off when it's answered. It carries three states: Said, Heard, Answered.\n\nColor — five, each a physical thing on the street:\nCity blue #1B44E8 the city · Signal orange #F5821F the work · Street yellow #FFD60A the markings · Asphalt navy #0B2149 the road · Slip cream #F4F1EA the paper\n\nOrange is work-zone orange — a cone, a vest, a repair in progress. Yellow is the permanent paint already on the road.\n\nType: Archivo Black for the street, the signs, the stencil. Public Sans for everything read up close, in the hand. Grit outside, clarity in the hand.\n\nTHE CAMPAIGN:\nSix posters in English, Spanish, Bengali, Chinese, Russian and Arabic and it's designed in each script rather than translated at the end, with the Arabic laid out right to left. Each placement runs the language that block actually speaks: Parkchester in Bengali, Brighton Beach in Russian, Sunset Park in Chinese, Fordham Road in Spanish, Victory Boulevard in Arabic. The media plan and the language plan are the same decision. Plus the window decal, a billboard, the slip and stub, the shop-window screens, and the street stencil.\n\nMY ROLE:\nI co-designed the brand and campaign, and specifically:\n\n- The window decal — the piece that has to be recognizable from across a sidewalk, in a shop window already crowded with lottery, ATM and EBT signage. Designed as one system with the posters so the mark reads the same on every surface.\n- The color system — including the argument for work-zone orange over the original yellow, and the five-color, five-material framework.\n- Came up with the name TALLIED\n- Designed Final Presentation\n\nTHE TEAM:\nNour Mohsen — concept and system design\nAarohi Lal — brand and campaign, posters\nIsik Erturk — logo and slips\nMalachi Patton — brand and campaign, window decal, copy, presentation\n\nOUTCOME:\nAudience Award, voted by an audience of roughly 140 attendees — none of them competing designers. For a service built for New Yorkers who can't get their own city to answer them, being the project a general audience chose is the version of winning that fits the brief.",
+      "images": [
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_fbc6eaeb07b34e77b2400ad01270044c~mv2.png",
+          "alt": "Logo",
+          "title": "Logo",
+          "caption": "",
+          "width": 904,
+          "height": 277
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_31c72a6fc7bc464693484e8a33981916~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_c084e56efeba42bb9b430618ec7e54cd~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_3597c919597a469c9e9318f674263e6b~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_1ad42bb9c50246f08ec77c6195e53153~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_be30c735e2b84bf7baf1ebd8a6d88517~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_b4dc85ff1e0e4ad4a3b4ccbc31281667~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_30cebda3e25d4f0d9c9425151acab08b~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1482,
+          "height": 972
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_c495af1b180c4d0c8c5a071a468d3166~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3200,
+          "height": 4142
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_8509c31cdbcc4753963c3db7157d3fe6~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2688,
+          "height": 1520
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_c8992720a82140b5bae27487d8f9ced3~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2688,
+          "height": 1520
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_4d1a3b18ba434f5eb47d9f9f7e6be563~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_8597055b25bb469c8d94206ccc7042b5~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_acfa4584111d4a728eb3c4ff0af842f1~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_05848ba8128a4c01bca9bbd5132a3cd0~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_32ae22663a91455ca37c081a00c7e810~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_e46a09a35a754cadadb769f11f28a693~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_45ecabe8d0df4300a350e7c98bcfd3f4~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_78a8b8073df64dfdbb6bf776f7c2ec94~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_3ecf670c239a498b93234f755f97b3e0~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_4bcb5ebae5f2426e8d948b6609bbdc3d~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_8b963c19ed7c415992078f3f8745a25a~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 3072
+        }
+      ],
+      "media_in_order": [
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_fbc6eaeb07b34e77b2400ad01270044c~mv2.png",
+          "alt": "Logo",
+          "title": "Logo",
+          "caption": "",
+          "width": 904,
+          "height": 277
+        },
+        {
+          "kind": "video",
+          "video_id": "d267ea_a9daa5f805f34acb98ad4c4d34b066de",
+          "title": "Video",
+          "caption": "",
+          "poster": "https://static.wixstatic.com/media/d267ea_a9daa5f805f34acb98ad4c4d34b066def000.jpg",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_31c72a6fc7bc464693484e8a33981916~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_c084e56efeba42bb9b430618ec7e54cd~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_3597c919597a469c9e9318f674263e6b~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_1ad42bb9c50246f08ec77c6195e53153~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_be30c735e2b84bf7baf1ebd8a6d88517~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_b4dc85ff1e0e4ad4a3b4ccbc31281667~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1080,
+          "height": 1350
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_30cebda3e25d4f0d9c9425151acab08b~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 1482,
+          "height": 972
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_c495af1b180c4d0c8c5a071a468d3166~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3200,
+          "height": 4142
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_8509c31cdbcc4753963c3db7157d3fe6~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2688,
+          "height": 1520
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_c8992720a82140b5bae27487d8f9ced3~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2688,
+          "height": 1520
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_4d1a3b18ba434f5eb47d9f9f7e6be563~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_8597055b25bb469c8d94206ccc7042b5~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_acfa4584111d4a728eb3c4ff0af842f1~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_05848ba8128a4c01bca9bbd5132a3cd0~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_32ae22663a91455ca37c081a00c7e810~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_e46a09a35a754cadadb769f11f28a693~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_45ecabe8d0df4300a350e7c98bcfd3f4~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_78a8b8073df64dfdbb6bf776f7c2ec94~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_3ecf670c239a498b93234f755f97b3e0~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_4bcb5ebae5f2426e8d948b6609bbdc3d~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_8b963c19ed7c415992078f3f8745a25a~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2048,
+          "height": 3072
+        }
+      ],
+      "links": [
+        {
+          "text": "Presentation Link",
+          "href": "https://www.figma.com/deck/kCwU7hIgbBK5BtYoEc3u0E"
+        }
+      ],
+      "videos_detail": [
+        {
+          "kind": "video",
+          "video_id": "d267ea_a9daa5f805f34acb98ad4c4d34b066de",
+          "title": "Video",
+          "caption": "",
+          "poster": "https://static.wixstatic.com/media/d267ea_a9daa5f805f34acb98ad4c4d34b066def000.jpg",
+          "width": 1920,
+          "height": 1080,
+          "url": "https://video.wixstatic.com/video/d267ea_a9daa5f805f34acb98ad4c4d34b066de/1080p/mp4/file.mp4",
+          "available_qualities": {
+            "1080p": "https://video.wixstatic.com/video/d267ea_a9daa5f805f34acb98ad4c4d34b066de/1080p/mp4/file.mp4",
+            "720p": "https://video.wixstatic.com/video/d267ea_a9daa5f805f34acb98ad4c4d34b066de/720p/mp4/file.mp4",
+            "480p": "https://video.wixstatic.com/video/d267ea_a9daa5f805f34acb98ad4c4d34b066de/480p/mp4/file.mp4"
+          }
+        }
+      ],
+      "videos": [
+        "https://video.wixstatic.com/video/d267ea_a9daa5f805f34acb98ad4c4d34b066de/1080p/mp4/file.mp4"
+      ]
+    },
+    {
+      "slug": "civic-by-design",
+      "collection": "figma-challenge",
+      "url": "https://www.malachipatton.com/portfolio-collections/figma-challenge/civic-by-design",
+      "page_title": "Figma Challenge - RELPY. | Advertising Portfolio",
+      "title": "Figma Challenge - RELPY.",
+      "listing_title": "Figma Challenge - RELPY.",
+      "cover_image": "https://static.wixstatic.com/media/d267ea_f54d06bcb8504696830c24ec29d7efef~mv2.png",
+      "cover_alt": "Figma Challenge - RELPY.",
+      "hero_images": [
+        {
+          "url": "https://static.wixstatic.com/media/d267ea_f54d06bcb8504696830c24ec29d7efef~mv2.png",
+          "alt": "",
+          "width": 1024,
+          "height": 1024
+        }
+      ],
+      "details": [
+        {
+          "label": "Project type",
+          "value": "Brand"
+        }
+      ],
+      "text_blocks": [
+        {
+          "type": "heading",
+          "text": "Challenge:"
+        },
+        {
+          "type": "paragraph",
+          "text": "New Yorkers file roughly 610,000 noise complaints a year, the single most common complaint in the city (Source: NYC Open Data, 311). Most people who file one never find out what happened."
+        },
+        {
+          "type": "paragraph",
+          "text": "Design a creative noise complaint solution where New Yorkers actually get closure."
+        },
+        {
+          "type": "heading",
+          "text": "Solution:"
+        },
+        {
+          "type": "paragraph",
+          "text": "REPLY. — a civic brand built on honesty instead of reassurance."
+        },
+        {
+          "type": "paragraph",
+          "text": "REPLY. doesn’t promise to stop the noise. It promises to tell you what happened, including why nothing did. An officer arrived at 5:42 AM and the noise had stopped; under the noise code, no violation could be issued. That’s a worse outcome than enforcement and a far better experience than nothing, because it’s an answer."
+        },
+        {
+          "type": "paragraph",
+          "text": "The name is the one word for what the city never does. The period is the mark, and it means the ending — the thing every complaint is owed."
+        },
+        {
+          "type": "heading",
+          "text": "Strategy:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Most responses to this brief build a status tracker. The trouble is there’s usually nothing to track: an honest progress bar on this system reads Received → Routed → Closed, no violation observed. Four steps to a dead end. I took the dead end as the design problem rather than designing around it."
+        },
+        {
+          "type": "paragraph",
+          "text": "Two posters built as opposites. The first withholds. A barely readable 21,466 sits ghosted behind a small, orange 137, so you register the scale of the failure before you read a word of explanation. The second tells you straight → “You filed. Here’s what happened.” → on flat orange, carrying a line most campaigns wouldn’t run: “Even when the answer is that nothing was done.” Withholding, then telling, is the brand’s argument performed in two sheets."
+        },
+        {
+          "type": "paragraph",
+          "text": "Colors with a civic claim. Blue and orange are the New York City flag and the subway. Orange carries the complaint, blue carries the answer."
+        },
+        {
+          "type": "paragraph",
+          "text": "Type as the whole system. Archivo Black for display, IBM Plex Mono for data and captions — the mono signals record-keeping, which is what the service actually provides. Two type sizes per surface, one left margin, five colors. The restraint is the respect."
+        },
+        {
+          "type": "paragraph",
+          "text": "Every number sourced on the surface it appears. Citing NYC Open Data and the State Comptroller audits in the work is what separates civic design from a graphic with a statistic on it."
+        }
+      ],
+      "description_raw": "Challenge: \nNew Yorkers file roughly 610,000 noise complaints a year, the single most common complaint in the city (Source: NYC Open Data, 311). Most people who file one never find out what happened. \nDesign a creative noise complaint solution where New Yorkers actually get closure.\n\nSolution:\nREPLY. — a civic brand built on honesty instead of reassurance.\n\nREPLY. doesn’t promise to stop the noise. It promises to tell you what happened, including why nothing did. An officer arrived at 5:42 AM and the noise had stopped; under the noise code, no violation could be issued. That’s a worse outcome than enforcement and a far better experience than nothing, because it’s an answer.\n\nThe name is the one word for what the city never does. The period is the mark, and it means the ending — the thing every complaint is owed.\n\nStrategy:\nMost responses to this brief build a status tracker. The trouble is there’s usually nothing to track: an honest progress bar on this system reads Received → Routed → Closed, no violation observed. Four steps to a dead end. I took the dead end as the design problem rather than designing around it.\n\nTwo posters built as opposites. The first withholds. A barely readable 21,466 sits ghosted behind a small, orange 137, so you register the scale of the failure before you read a word of explanation. The second tells you straight → “You filed. Here’s what happened.” → on flat orange, carrying a line most campaigns wouldn’t run: “Even when the answer is that nothing was done.” Withholding, then telling, is the brand’s argument performed in two sheets.\n\nColors with a civic claim. Blue and orange are the New York City flag and the subway. Orange carries the complaint, blue carries the answer.\n\nType as the whole system. Archivo Black for display, IBM Plex Mono for data and captions — the mono signals record-keeping, which is what the service actually provides. Two type sizes per surface, one left margin, five colors. The restraint is the respect.\n\nEvery number sourced on the surface it appears. Citing NYC Open Data and the State Comptroller audits in the work is what separates civic design from a graphic with a statistic on it.",
+      "images": [
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_9dd1090e94964ca6a2a98d813ab2ff98~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2400,
+          "height": 3600
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_4fa60e044cc54254b68f8d80c91ef5c2~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2400,
+          "height": 3600
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_da580fd424fe418aa849a2d286b24165~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_4d491be70d23493a80e054255251b369~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 594,
+          "height": 183
+        }
+      ],
+      "media_in_order": [
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_9dd1090e94964ca6a2a98d813ab2ff98~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2400,
+          "height": 3600
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_4fa60e044cc54254b68f8d80c91ef5c2~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 2400,
+          "height": 3600
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_da580fd424fe418aa849a2d286b24165~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 3840,
+          "height": 2160
+        },
+        {
+          "kind": "image",
+          "url": "https://static.wixstatic.com/media/d267ea_4d491be70d23493a80e054255251b369~mv2.png",
+          "alt": "",
+          "title": "",
+          "caption": "",
+          "width": 594,
+          "height": 183
+        }
+      ],
+      "links": [],
+      "videos_detail": [],
+      "videos": []
+    }
+  ],
+  "other_pages": {
+    "privacy-policy": {
+      "url": "https://www.malachipatton.com/privacy-policy",
+      "page_title": "Privacy Policy | Advertising Portfolio",
+      "note": "Wix template boilerplate left unedited by site owner",
+      "blocks": [
+        {
+          "tag": "h1",
+          "text": "Privacy Policy",
+          "links": []
+        },
+        {
+          "tag": "h2",
+          "text": "A legal disclaimer",
+          "links": []
+        },
+        {
+          "tag": "p",
+          "text": "The explanations and information provided on this page are only general and high-level explanations and information on how to write your own document of a Privacy Policy. You should not rely on this article as legal advice or as recommendations regarding what you should actually do, because we cannot know in advance what are the specific privacy policies you wish to establish between your business and your customers and visitors. We recommend that you seek legal advice to help you understand and to assist you in the creation of your own Privacy Policy.",
+          "links": []
+        },
+        {
+          "tag": "h2",
+          "text": "Privacy Policy - the basics",
+          "links": []
+        },
+        {
+          "tag": "p",
+          "text": "Having said that, a privacy policy is a statement that discloses some or all of the ways a website collects, uses, discloses, processes, and manages the data of its visitors and customers. It usually also includes a statement regarding the website’s commitment to protecting its visitors’ or customers’ privacy, and an explanation about the different mechanisms the website is implementing in order to protect privacy. ",
+          "links": []
+        },
+        {
+          "tag": "p",
+          "text": " ",
+          "links": []
+        },
+        {
+          "tag": "p",
+          "text": "Different jurisdictions have different legal obligations of what must be included in a Privacy Policy. You are responsible to make sure you are following the relevant legislation to your activities and location. ",
+          "links": []
+        },
+        {
+          "tag": "h2",
+          "text": "What to include in the Privacy Policy",
+          "links": []
+        },
+        {
+          "tag": "p",
+          "text": "Generally speaking, a Privacy Policy often addresses these types of issues: the types of information the website is collecting and the manner in which it collects the data; an explanation about why is the website collecting these types of information; what are the website’s practices on sharing the information with third parties; ways in which your visitors and customers can exercise their rights according to the relevant privacy legislation; the specific practices regarding minors’ data collection; and much, much more. ",
+          "links": []
+        },
+        {
+          "tag": "p",
+          "text": "\n\nTo learn more about this, check out our article “Creating a Privacy Policy”.",
+          "links": [
+            "https://support.wix.com/en/article/creating-a-privacy-policy"
+          ]
+        }
+      ]
+    },
+    "accessibility-statement": {
+      "url": "https://www.malachipatton.com/accessibility-statement",
+      "page_title": "Accessibility Statement | Advertising Portfolio",
+      "note": "Wix template boilerplate left unedited by site owner",
+      "blocks": [
+        {
+          "tag": "p",
+          "text": "Welcome to the Advertising Portfolio, a personal showcase dedicated to highlighting my achievements and projects in the advertising field. Here, you will find a curated collection of my work that demonstrates my skills, creativity, and passion for advertising.",
+          "links": []
+        },
+        {
+          "tag": "h1",
+          "text": "Get in Touch",
+          "links": []
+        },
+        {
+          "tag": "p",
+          "text": "This section features selected projects that exemplify my expertise in advertising, including campaign strategies, creative designs, and successful outcomes.",
+          "links": []
+        },
+        {
+          "tag": "h2",
+          "text": "What my portfolio represents",
+          "links": []
+        },
+        {
+          "tag": "p",
+          "text": "My portfolio showcases a diverse range of advertising projects, illustrating my ability to connect with audiences and deliver impactful messages across various platforms.",
+          "links": []
+        },
+        {
+          "tag": "h2",
+          "text": "Client Testimonials",
+          "links": []
+        },
+        {
+          "tag": "p",
+          "text": "Here are some insights from clients I've collaborated with, reflecting their experiences and the results achieved through our advertising campaigns.",
+          "links": []
+        },
+        {
+          "tag": "h2",
+          "text": "If you would like to discuss potential collaborations, ask questions, or provide feedback, feel free to reach out through the following contact information:",
+          "links": []
+        },
+        {
+          "tag": "p",
+          "text": "You can contact me at:\n[Your Name]\n[Your Phone Number]\n[Your Email Address]\n[Your LinkedIn Profile or Website]",
+          "links": []
+        },
+        {
+          "tag": "h2",
+          "text": "Accessibility arrangements in the organization [only add if relevant]",
+          "links": []
+        },
+        {
+          "tag": "p",
+          "text": "[Enter a description of the accessibility arrangements in the physical offices / branches of your site's organization or business. The description can include all current accessibility arrangements  - starting from the beginning of the service (e.g., the parking lot and / or  public transportation stations) to the end (such as the service desk, restaurant table, classroom etc.). It is also required to specify any additional accessibility arrangements, such as disabled services and their location, and accessibility accessories (e.g. in audio inductions and elevators) available for use]",
+          "links": []
+        },
+        {
+          "tag": "h2",
+          "text": "Requests, issues, and suggestions",
+          "links": []
+        },
+        {
+          "tag": "p",
+          "text": "If you find an accessibility issue on the site, or if you require further assistance, you are welcome to contact us through the organization's accessibility coordinator:",
+          "links": []
+        },
+        {
+          "tag": "p",
+          "text": "[Name of the accessibility coordinator]",
+          "links": []
+        },
+        {
+          "tag": "p",
+          "text": "[Telephone number of the accessibility coordinator]",
+          "links": []
+        },
+        {
+          "tag": "p",
+          "text": "[Email address of the accessibility coordinator]",
+          "links": []
+        },
+        {
+          "tag": "p",
+          "text": "[Enter any additional contact details if relevant / available]",
+          "links": []
+        }
+      ]
+    }
+  }
+}
