@@ -5,6 +5,10 @@ sentence on the generated pages comes from it. Edits are limited to reordering,
 trimming, typo fixes and light rephrasing, and each one is listed in FIXES or
 written inline below where it happens.
 
+His resume (public/malachi/Malachi-Patton-Resume.pdf, "Designed Resume 2027") is the
+second source: titles, dates, the OHG competition result, agency and experience
+come from it and are marked "# resume" below.
+
 Run:  python3 malachi/_build/build.py   (from the repo root)
 """
 
@@ -18,6 +22,7 @@ P = {p["slug"]: p for p in SRC["projects"]}
 E = html.escape
 
 EMAIL = SRC["site"]["email"]
+RESUME = "/malachi/Malachi-Patton-Resume.pdf"
 LINKEDIN = next(s["href"] for s in SRC["site"]["socials"] if s["name"].lower() == "linkedin").replace("http://", "https://")
 
 
@@ -111,6 +116,7 @@ def top(current):
           {link("/malachi/#work", "Work", "work")}
           {link("/malachi/photography/", "Photography", "photography")}
           {link("/malachi/about/", "About", "about")}
+          <a href="{RESUME}" target="_blank" rel="noopener">Resume</a>
           <a href="mailto:{EMAIL}">Contact</a>
         </nav>
       </div>
@@ -125,7 +131,7 @@ def foot():
         <p class="display"><a href="mailto:{EMAIL}">{E(EMAIL)}</a></p>
         <div class="mp-foot__row">
           <span>Malachi Patton · New York City</span>
-          <span><a href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn ↗</a></span>
+          <span><a href="{RESUME}" target="_blank" rel="noopener">Resume (PDF) ↗</a> &nbsp;·&nbsp; <a href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn ↗</a></span>
         </div>
       </div>
     </footer>
@@ -151,7 +157,7 @@ PROJECTS.append(dict(
     cover=P[s]["cover_image"],
     facts=[
         ("Context", "Civic by Design 2026 · AIGA New York × Designpreneurs · NYC Government Hackathon"),
-        ("Format", "Two days · Team of four"),
+        ("Format", "Two days · Team of four · Nov 2026"),  # date: resume
         ("My role", "Brand and campaign, window decal, copy, presentation"),
         ("Outcome", "Winner, Audience Award"),
     ],
@@ -169,7 +175,7 @@ PROJECTS.append(dict(
                           para(s, "Orange is work-zone orange"), para(s, "Type: Archivo Black")]),
     ],
     gallery=[
-        dict(cols=3, items=[(T[i], f"TALLIED poster, {lang}") for i, lang in
+        dict(cols=3, ratio="4 / 5", items=[(T[i], f"TALLIED poster, {lang}") for i, lang in
                             zip(range(1, 7), ["English", "Spanish", "Bengali", "Arabic", "Russian", "Chinese"])]),
     ],
     sections2=[
@@ -199,8 +205,8 @@ PROJECTS.append(dict(
     cover=None, cover_video=V[1],
     facts=[
         ("Client", "The Black Canon"),
-        ("Format", "Two-film campaign"),
-        ("My role", "Copywriter: research, scripts, storyboards, on-set production support"),
+        ("Agency", "100 Roses from Concrete · May – Jul 2026"),  # resume
+        ("My role", "Copywriter: research, scripts, ad copy, storyboards; shot video on set"),  # resume + site
         ("Outcome", "Both films were selected by the client and produced."),
     ],
     links=[],
@@ -213,7 +219,11 @@ PROJECTS.append(dict(
         ("The idea", [para(s, "We positioned the collection"), para(s, "That thinking shaped a two-film campaign")]),
     ],
     gallery=[dict(cols=1, items=[], videos=[(V[1], "The Black Canon, film 2")])],
-    role=[para(s, "Copywriter. I helped")],
+    role=[para(s, "Copywriter. I helped"),
+          # resume bullets
+          ("ul", ["Wrote scripts and ad copy for The Black Canon’s digital and social campaign, from research and storyboards to production.",
+                  "Presented concepts to the client with the creative team; turned revisions around same or next day.",
+                  "Supported two films from pre-production through the shoot, and shot video on set."])],
     outcome=[para(s, "Both films were selected")],
     credits=[("Account managers", "Sydney Spotts, Merina Begum"), ("Art directors", "Cing Dim, Nicole Rosas, Amy Le"),
              ("Copywriters", "Chelsea Edwards, Malachi Patton, Ilyssa Pitzer"),
@@ -290,7 +300,8 @@ PROJECTS.append(dict(
     cover=P[s]["cover_image"],
     facts=[
         ("Context", "AI Design Hackathon · Designpreneurs × COMD, NYC College of Technology"),
-        ("Timeline", "Under 24 hours"),
+        ("Timeline", "Under 24 hours · Apr 2026"),  # date: resume
+        ("My role", "Co-developer"),  # resume
         ("Tools", "Claude, ChatGPT, Gemini, Lovable, Luma AI, Flora, Gamma"),
         ("Outcome", "3rd place"),
     ],
@@ -301,14 +312,15 @@ PROJECTS.append(dict(
                          para(s, "After speaking with classmates")]),
         ("Our thinking", [("q", "The commute already happens."), para(s, "The core insight driving"), para(s, "We also knew that any solution")]),
         ("The solution", [para(s, "CityTechLink is a two-part system"),
-                          ("h", "Track 1 — The app"), para(s, "The CityTechLink mobile app"), para(s, "Beyond studying"),
-                          ("h", "Track 2 — The Commute Hub"), para(s, "The CityTechLink Commute Hub"),
-                          para(s, "The platform is powered by four AI")]),
+                          ("h", "Track 1 — The app"), para(s, "The CityTechLink mobile app"), para(s, "Beyond studying")]),
     ],
     gallery=[dict(cols=2, items=[(C[0], "CityTechLink app screens: onboarding and home"),
-                                 (C[1], "CityTechLink app screens: study session")]),
-             dict(cols=2, items=[(C[2], "Commute Hub display at Jay Street–MetroTech station"),
-                                 (C[3], "CityTechLink interface: “Play together. Talk only if you want.”")])],
+                                 (C[1], "CityTechLink app screens: study session")])],
+    sections2=[("", [("h", "Track 2 — The Commute Hub"), para(s, "The CityTechLink Commute Hub")])],
+    gallery2=[dict(cols=2, items=[(C[2], "Commute Hub display at Jay Street–MetroTech station"),
+                                  (C[3], "CityTechLink interface: “Play together. Talk only if you want.”")])],
+    role=["Built and presented a working prototype, PRD and pitch video in under 24 hours using Claude, ChatGPT, Gemini, Lovable and Luma."],  # resume
+    extra2=[("How it's built", [para(s, "The platform is powered by four AI")])],
     outcome=[para(s, "CityTechLink was developed in under 24 hours")],
     extra=[("Deliverables", [para(s, "Live clickable prototype")])],
     credits=[("Team", "Malachi Patton, Valeria Lee, Vicky Dominguez")], credits_by_role=True,
@@ -318,18 +330,19 @@ PROJECTS.append(dict(
 s = "ohg-campaign"
 O = P[s]["images"]
 PROJECTS.append(dict(
-    slug="ohg", src=s, title="OHG Campaign",
-    kind="Healthcare campaign · Team", badge=None,
+    slug="obesity-without-stigma", src=s, title="Obesity Without Stigma",  # resume name; "OHG Campaign" on his site
+    kind="Health campaign · Omnicom Health", badge="2nd place",
     line="Small steps add up.",  # headline from his posters
     summary=para(s, "Inspire patients and HCPs").replace("HCPs", "healthcare providers (HCPs)"),
     cover=P[s]["cover_image"],
     facts=[
+        ("Context", "Omnicom Health Brand Challenge · Oct – Nov 2025"),  # resume
         ("Audience", "Individuals and communities seeking professional weight-loss support"),
-        ("My role", "Copywriter, and designer of the first poster"),
-        ("Team", "COMD team of six"),
+        ("My role", "Copywriter and designer: campaign copy, the poster, the icon set and every mock-up"),  # resume
+        ("Outcome", "2nd place"),  # resume
     ],
     links=[],
-    hero=dict(kind="img", im=O[3], alt="OHG billboard: “Small steps add up. Earn rewards when you fight obesity!”"),
+    hero=dict(kind="img", im=O[3], alt="Obesity Without Stigma billboard: “Small steps add up. Earn rewards when you fight obesity!”"),
     sections=[
         ("The problem", [para(s, "Obesity is often viewed")]),
         ("The insight", [para(s, "Through research and team discussion")]),
@@ -342,6 +355,7 @@ PROJECTS.append(dict(
              dict(cols=1, items=[(O[0], "OHG rewards app screens")], videos=[(P[s]["videos"][0], "OHG campaign video")]),
              dict(cols=3, items=[(O[5], "OHG poster at a subway entrance"), (O[6], "OHG digital billboard on the street"),
                                  (O[7], "OHG social post")])],
+    outcome=["2nd place, Omnicom Health Brand Challenge."],  # resume
     extra=[("Reflection", [para(s, "This project strengthened")])],
     credits=[("COMD team", "Erika Maza, Melissa Marana, Shay Paz, Miranda Norris, Amir Gamble and Malachi Patton")],
     credits_by_role=True,
@@ -368,7 +382,7 @@ PROJECTS.append(dict(
                       .replace("This project will contain", "The project contains")
                       .replace("I will also build a website that contains", "A campaign website carries")]),
     ],
-    gallery=[dict(cols=5, items=[(I[i], "Invisible Poverty poster, black-and-white portrait with headline") for i in range(5)]),
+    gallery=[dict(cols=5, ratio="9 / 16", items=[(I[i], "Invisible Poverty poster, black-and-white portrait with headline") for i in range(5)]),
              dict(cols=2, items=[(I[5], "Invisible Poverty billboard: “The heaviest backpack is the one nobody else can see”"),
                                  (I[6], "Invisible Poverty billboard: “How do you do homework if you are homeless”")]),
              dict(cols=3, items=[(I[12], "Invisible Poverty poster in a bus shelter"), (I[13], "Invisible Poverty poster on the street"),
@@ -392,7 +406,7 @@ PROJECTS.append(dict(
     ],
     links=[],
     hero=None,
-    gallery_first=[dict(cols=4, items=[(N[i], "Play for the World poster") for i in range(4)])],
+    gallery_first=[dict(cols=4, ratio="2 / 3", items=[(N[i], "Play for the World poster") for i in range(4)])],
     sections=[
         ("The problem", [para(s, "Nike has long owned performance")]),
         ("Audience", [para(s, "The target audience is")]),
@@ -404,13 +418,16 @@ PROJECTS.append(dict(
 ))
 
 
+ORDER = ["tallied", "the-black-canon", "obesity-without-stigma", "reply", "citytechlink", "fentanyl", "invisible-poverty", "nike"]
+PROJECTS.sort(key=lambda p: ORDER.index(p["slug"]))
+
 # ---------- render ----------
 
 CARD_COVERS = {
     "tallied": [P["tallied"]["images"][20]],
     "reply": [P["civic-by-design"]["images"][2]],
     "fentanyl": P["fentanyl-project"]["images"][:3],
-    "ohg": [P["ohg-campaign"]["images"][3]],
+    "obesity-without-stigma": [P["ohg-campaign"]["images"][3]],
     "invisible-poverty": [P["invisible-poverty"]["images"][5]],
     "nike": P["nike"]["images"][:4],
 }
@@ -450,12 +467,15 @@ def gallery_html(groups):
                         f'{img_tag(im, alt, sizes=sizes)}</button></figure>')
         for src, label in g.get("videos", []):
             figs.append(f'<figure class="wide">{video_tag(src, label)}<figcaption>{E(label)}</figcaption></figure>')
-        out.append(f'<div class="cs-media" style="--cols:{cols}">{"".join(figs)}</div>')
+        ratio = f';--ratio:{g["ratio"]}' if g.get("ratio") else ""
+        cls = "cs-media has-ratio" if ratio else "cs-media"
+        out.append(f'<div class="{cls}" style="--cols:{cols}{ratio}">{"".join(figs)}</div>')
     return "\n".join(out)
 
 
 def section(label, blocks):
-    return f'<section class="cs-body"><h2>{E(label)}</h2><div class="cs-text">{text_html(blocks)}</div></section>'
+    head = f"<h2>{E(label)}</h2>" if label else "<div></div>"
+    return f'<section class="cs-body{" cs-body--cont" if not label else ""}">{head}<div class="cs-text">{text_html(blocks)}</div></section>'
 
 
 def project_page(p, nxt):
@@ -481,6 +501,8 @@ def project_page(p, nxt):
     body.append(gallery_html(p.get("gallery")))
     body += [section(l, b) for l, b in p.get("sections2", [])]
     body.append(gallery_html(p.get("gallery2")))
+    for l, b in p.get("extra2", []):
+        body.append(section(l, b))
     if p.get("role"):
         body.append(section("My role", p["role"]))
     for l, b in p.get("extra", []):
@@ -509,7 +531,7 @@ def project_page(p, nxt):
       {hero}
       {"".join(body)}
       <a class="cs-next" href="/malachi/work/{nxt["slug"]}/">
-        <div><p class="eyebrow">Next project</p><p class="display">{E(nxt["title"])} →</p><p class="cs-next__line">{E(nxt["line"])}</p></div>
+        <div><p class="eyebrow">Next project</p><p class="display">{E(nxt["title"])}&nbsp;→</p><p class="cs-next__line">{E(nxt["line"])}</p></div>
         <div class="cs-next__img">{nxt_media}</div>
       </a>
     </main>
@@ -523,7 +545,7 @@ def home_page():
     cards = "".join(card(p, i + 1, featured=(i == 0)) for i, p in enumerate(PROJECTS))
     return (
         head("Malachi Patton — Advertising, New York City",
-             "Malachi Patton is an advertising creative in New York City and a graduate of NYC College of Technology (City Tech).",
+             "Malachi Patton is a visual designer and copywriter in New York City, working in advertising. BFA in Communication Design, NYC College of Technology (CUNY).",
              "/malachi/", wix(CARD_COVERS["tallied"][0]["url"], 1200))
         + top("home")
         + f"""    <main id="main">
@@ -532,13 +554,14 @@ def home_page():
         <h1 class="display">Malachi Patton<em>.</em></h1>
         <div class="mp-hero__row">
           <p class="mp-hero__lede">I write, design and build strategy for advertising that tells stories, inspires action, and builds relationships between brands and their audiences.</p>
-          <p class="mp-hero__meta">Copywriter, designer and strategist. Recent graduate of New York City College of Technology (City Tech) in Brooklyn. <a href="/malachi/about/">About me →</a></p>
+          <p class="mp-hero__meta">Visual designer &amp; copywriter. BFA in Communication Design, New York City College of Technology (CUNY), 2026. <a href="/malachi/about/">About me</a> · <a href="{RESUME}" target="_blank" rel="noopener">Resume (PDF)</a></p>
         </div>
       </section>
       <ul class="mp-proof" aria-label="Recognition">
         <li><strong>Audience Award</strong><span>TALLIED · Civic by Design 2026, AIGA New York × Designpreneurs</span></li>
-        <li><strong>Produced</strong><span>The Black Canon · both films selected by the client</span></li>
+        <li><strong>2nd place</strong><span>Obesity Without Stigma · Omnicom Health Brand Challenge</span></li>
         <li><strong>3rd place</strong><span>CityTechLink · AI Design Hackathon, Designpreneurs × COMD</span></li>
+        <li><strong>Produced</strong><span>The Black Canon · both films selected by the client</span></li>
       </ul>
       <div class="mp-section-head" id="work"><h2>Selected work</h2><p>{len(PROJECTS)} projects</p></div>
       <div class="mp-grid">
@@ -590,6 +613,44 @@ def photo_page():
     )
 
 
+# All from his resume ("Designed Resume 2027").
+RESUME_ROWS = {
+    "Recognition": [
+        ("Audience Award", "TALLIED · Civic by Design 2026, AIGA NY × Designpreneurs", "Nov 2026"),
+        ("3rd place", "CityTechLink · Designpreneurs AI Hackathon", "Apr 2026"),
+        ("2nd place", "Obesity Without Stigma · Omnicom Health Brand Challenge", "Oct – Nov 2025"),
+    ],
+    "Experience": [
+        ("Copywriter", "100 Roses from Concrete · New York, NY. Scripts and ad copy for The Black Canon’s digital and social campaign; presented concepts to the client; shot video on set.", "May – Jul 2026"),
+        ("Design Intern", "NYPIRG (New York Public Interest Research Group). Social media infographics on voting rights, The People’s Money and NYPIRG events; turned policy statistics into data visualizations for a general audience.", "Sep – Dec 2025"),
+        ("Library Assistant", "Brooklyn Educational Opportunity Center. Library resources, tech support, student records, exam proctoring.", "Oct 2023 – Present"),
+    ],
+    "Education": [
+        ("BFA, Communication Design", "New York City College of Technology (CUNY) · Brooklyn, NY", "May 2026"),
+    ],
+    "Volunteering": [
+        ("Photographer & Videographer", "Area Youth Ministry. Shot two youth volleyball tournaments; edited the highlight video.", "2025"),
+    ],
+}
+RESUME_SKILLS = [
+    ("Design", "Branding, campaign design, typography, layout, data visualization, web design, photography"),
+    ("Writing", "Copywriting, ad & social copy, video scripts, campaign concepts, client presentations"),
+    ("Software", "Photoshop, Illustrator, InDesign, Lightroom, Premiere Pro, Figma, PowerPoint, Excel, Outlook"),
+    ("AI tools", "Claude, ChatGPT, Gemini, Lovable (prototyping), Luma, Flora, Magnific (image & video)"),
+]
+
+
+def resume_html():
+    blocks = []
+    for label, rows in RESUME_ROWS.items():
+        items = "".join(f'<li><div><strong>{E(a)}</strong><p>{E(b)}</p></div><span>{E(c)}</span></li>' for a, b, c in rows)
+        blocks.append(f'<section class="cs-body"><h2>{E(label)}</h2><ul class="rs-list">{items}</ul></section>')
+        if label == "Experience":
+            skills = "".join(f"<div><dt>{E(a)}</dt><dd>{E(b)}</dd></div>" for a, b in RESUME_SKILLS)
+            blocks.append(f'<section class="cs-body"><h2>Skills &amp; tools</h2><dl class="rs-skills">{skills}</dl></section>')
+    return "\n".join(blocks)
+
+
 def about_page():
     about = SRC["about"]["paragraphs"]
     vision = SRC["home"]["sections"][2]
@@ -608,13 +669,11 @@ def about_page():
         <div>
           <div class="ab__photo">{img_tag(portrait, "Portrait of Malachi Patton", sizes="(max-width: 820px) 100vw, 40vw", eager=True)}</div>
           <ul class="ab__list">
-            <li><span>Based in</span>New York City</li>
-            <li><span>Education</span>NYC College of Technology (City Tech)</li>
-            <li><span>Roles</span>Copywriter · Designer · Strategist</li>
-            <li><span>Recognition</span>Audience Award, Civic by Design 2026</li>
-            <li><span></span>3rd place, AI Design Hackathon</li>
+            <li><span>Title</span>Visual Designer &amp; Copywriter</li>
+            <li><span>Based in</span>New York, NY</li>
             <li><span>Email</span><a href="mailto:{EMAIL}">{E(EMAIL)}</a></li>
             <li><span>LinkedIn</span><a href="{LINKEDIN}" target="_blank" rel="noopener">malachi-patton ↗</a></li>
+            <li><span>Resume</span><a href="{RESUME}" target="_blank" rel="noopener">PDF ↗</a></li>
           </ul>
         </div>
         <div>
@@ -628,9 +687,10 @@ def about_page():
             <p>{E(photo_part)}</p>
             <p>{E(growth)}</p>
           </div>
-          <ul class="cs-links"><li><a class="btn btn--solid" href="/malachi/#work">See the work</a></li><li><a class="btn" href="mailto:{EMAIL}">Email me</a></li></ul>
+          <ul class="cs-links"><li><a class="btn btn--solid" href="/malachi/#work">See the work</a></li><li><a class="btn" href="{RESUME}" target="_blank" rel="noopener">Resume (PDF)</a></li><li><a class="btn" href="mailto:{EMAIL}">Email me</a></li></ul>
         </div>
       </div>
+      <div class="rs">{resume_html()}</div>
     </main>
 """
         + foot()
@@ -648,5 +708,10 @@ if __name__ == "__main__":
     write("index.html", home_page())
     write("about/index.html", about_page())
     write("photography/index.html", photo_page())
+    # The OHG page was renamed; keep the old URL working.
+    write("work/ohg/index.html", '<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex">'
+          '<meta http-equiv="refresh" content="0; url=/malachi/work/obesity-without-stigma/">'
+          '<title>Moved</title>'
+          '<a href="/malachi/work/obesity-without-stigma/">Moved to Obesity Without Stigma</a>\n')
     for i, p in enumerate(PROJECTS):
         write(f"work/{p['slug']}/index.html", project_page(p, PROJECTS[(i + 1) % len(PROJECTS)]))

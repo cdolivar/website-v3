@@ -18,16 +18,18 @@ if (items.length) {
   let i = 0;
   let opener = null;
 
+  let set = items;
   const show = (n) => {
-    i = (n + items.length) % items.length;
-    const el = items[i];
+    i = (n + set.length) % set.length;
+    const el = set[i];
     img.src = el.dataset.lb;
     img.alt = el.querySelector("img")?.alt || "";
-    count.textContent = `${i + 1} / ${items.length}`;
+    count.textContent = `${i + 1} / ${set.length}`;
   };
-  const open = (n, from) => {
+  const open = (from) => {
     opener = from;
-    show(n);
+    set = items.filter((el) => !el.closest("details:not([open])"));
+    show(set.indexOf(from));
     box.classList.add("open");
     document.body.style.overflow = "hidden";
     box.querySelector(".lb-close").focus();
@@ -38,7 +40,7 @@ if (items.length) {
     opener?.focus();
   };
 
-  items.forEach((el, n) => el.addEventListener("click", () => open(n, el)));
+  items.forEach((el) => el.addEventListener("click", () => open(el)));
   box.querySelector(".lb-close").addEventListener("click", close);
   box.querySelector(".lb-prev").addEventListener("click", () => show(i - 1));
   box.querySelector(".lb-next").addEventListener("click", () => show(i + 1));
