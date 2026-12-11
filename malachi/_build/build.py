@@ -638,7 +638,12 @@ def project_page(p, nxt):
 
     og = wix((CARD_COVERS.get(p["slug"]) or [{"url": p["cover"]}])[0]["url"], 1200) if p.get("cover") else None
     nxt_cover = (CARD_COVERS.get(nxt["slug"]) or ([{"url": nxt["cover"]}] if nxt.get("cover") else []))
-    nxt_media = img_tag(nxt_cover[0], "", sizes="(max-width: 720px) 100vw, 40vw") if nxt_cover else ""
+    if nxt_cover:
+        nxt_media = img_tag(nxt_cover[0], "", sizes="(max-width: 720px) 100vw, 40vw")
+    elif nxt.get("cover_video"):
+        nxt_media = f'<video muted playsinline preload="metadata" aria-hidden="true"><source src="{nxt["cover_video"]}#t=4" type="video/mp4" /></video>'
+    else:
+        nxt_media = ""
     return (
         head(f'{p["title"]} | Malachi Patton', p["summary"], f'/malachi/work/{p["slug"]}/', og)
         + top("work")
